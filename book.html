@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Sovereign Founder — Minutes Leung · UNDIVIDED</title>
+  <meta name="description" content="The origin document of UNDIVIDED. Money Magic and AI for Burned-Out Builders Ready to Wake Up. The book that bridges what no one else has dared to connect." />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --black:#080808; --black2:#111111; --black3:#1a1a1a;
+      --gold:#C9A84C; --gold2:#E8C96C;
+      --cream:#F5F0EB; --cream2:#EDE7DF;
+      --teal:#1A9A9A;
+      --white:#ffffff;
+      --serif:'Playfair Display',Georgia,serif;
+      --sans:'Inter',system-ui,sans-serif;
+    }
+    html { scroll-behavior: smooth; }
+    body { background: var(--black); color: var(--cream); font-family: var(--sans); font-weight: 300; line-height: 1.7; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1.25rem 4rem; background: rgba(8,8,8,0.94); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(201,168,76,0.12); }
+    .nav-logo { text-decoration: none; display: flex; flex-direction: column; gap: 0.05rem; }
+    .nav-logo-main { font-family: var(--serif); font-size: 1.15rem; letter-spacing: 0.2em; color: var(--gold); font-weight: 500; line-height: 1; }
+    .nav-logo-sub { font-size: 0.58rem; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(201,168,76,0.45); }
+    .nav-links { display: flex; gap: 2.5rem; align-items: center; }
+    .nav-links a { font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cream); text-decoration: none; transition: color 0.25s; }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta { border: 1px solid var(--gold); color: var(--gold) !important; padding: 0.55rem 1.4rem; }
+    .nav-cta:hover { background: var(--gold) !important; color: var(--black) !important; }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+    .hamburger span { display: block; width: 24px; height: 1px; background: var(--cream); }
+    .mobile-menu { display: none; position: fixed; inset: 0; z-index: 99; background: var(--black); flex-direction: column; align-items: center; justify-content: center; gap: 2.5rem; }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a { font-family: var(--serif); font-size: 1.8rem; color: var(--cream); text-decoration: none; }
+    .mobile-close { position: absolute; top: 2rem; right: 2rem; background: none; border: none; color: var(--cream); font-size: 1.5rem; cursor: pointer; }
+
+    .hero { padding: 9rem 2rem 7rem; }
+    .hero-grid { display: grid; grid-template-columns: 380px 1fr; gap: 7rem; align-items: center; max-width: 1100px; margin: 0 auto; }
+    .book-cover-img { width: 100%; max-width: 380px; aspect-ratio: 6/9; object-fit: cover; box-shadow: 16px 16px 60px rgba(0,0,0,0.7), -4px -4px 20px rgba(201,168,76,0.06); display: block; }
+    .origin-badge { display: inline-block; font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase; background: rgba(26,154,154,0.1); border: 1px solid rgba(26,154,154,0.25); color: var(--teal); padding: 0.4rem 1rem; margin-bottom: 1.4rem; }
+    .section-eyebrow { font-size: 0.68rem; letter-spacing: 0.35em; text-transform: uppercase; color: var(--gold); margin-bottom: 1.2rem; }
+    .section-title { font-family: var(--serif); font-size: clamp(2rem,4vw,3.5rem); font-weight: 400; line-height: 1.1; color: var(--white); margin-bottom: 0.5rem; }
+    .section-title em { font-style: italic; color: var(--gold); }
+    .book-subtitle { font-family: var(--serif); font-style: italic; font-size: 1rem; color: rgba(245,240,235,0.5); margin-bottom: 2rem; }
+    .sig-line { width: 50px; height: 1px; background: var(--gold); margin-bottom: 1.8rem; }
+    .section-body { font-size: 1rem; color: rgba(245,240,235,0.68); line-height: 1.85; }
+    .pull-quote { border-left: 2px solid var(--gold); padding: 1.2rem 1.8rem; margin: 2rem 0; background: rgba(201,168,76,0.05); }
+    .pull-quote p { font-family: var(--serif); font-style: italic; font-size: 1.1rem; color: var(--cream2); line-height: 1.7; }
+    .btn-primary { display: inline-block; padding: 1rem 2.6rem; background: var(--gold); color: var(--black); font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; text-decoration: none; transition: background 0.25s, transform 0.2s; }
+    .btn-primary:hover { background: var(--gold2); transform: translateY(-2px); }
+    .btn-ghost { display: inline-block; padding: 1rem 2.4rem; background: transparent; color: var(--cream); border: 1px solid rgba(245,240,235,0.3); font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; text-decoration: none; transition: border-color 0.25s, color 0.25s; }
+    .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+
+    section { padding: 6rem 2rem; }
+    .container { max-width: 1100px; margin: 0 auto; }
+
+    .what-inside { background: var(--black2); }
+    .chapters-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; background: rgba(201,168,76,0.1); border: 1px solid rgba(201,168,76,0.1); margin-top: 4rem; }
+    .chapter-card { background: var(--black2); padding: 2.5rem 2rem; transition: background 0.25s; }
+    .chapter-card:hover { background: var(--black3); }
+    .chapter-num { font-size: 0.65rem; letter-spacing: 0.3em; text-transform: uppercase; color: rgba(201,168,76,0.4); margin-bottom: 0.8rem; display: block; }
+    .chapter-title { font-family: var(--serif); font-size: 1.1rem; color: var(--white); margin-bottom: 0.6rem; font-weight: 400; }
+    .chapter-body { font-size: 0.88rem; color: rgba(245,240,235,0.55); line-height: 1.8; }
+
+    .for-who { background: var(--black); }
+    .for-who-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
+    .check-list { list-style: none; margin: 1.5rem 0 2.5rem; }
+    .check-list li { display: flex; gap: 1rem; padding: 0.75rem 0; border-bottom: 1px solid rgba(201,168,76,0.08); font-size: 0.92rem; color: rgba(245,240,235,0.7); }
+    .check-list li::before { content:'✦'; color: var(--gold); font-size: 0.65rem; flex-shrink: 0; margin-top: 0.25rem; }
+
+    .testimonials { background: var(--black2); }
+    .test-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 2rem; margin-top: 3rem; }
+    .test-card { background: var(--black3); border: 1px solid rgba(201,168,76,0.1); padding: 2.5rem; }
+    .test-stars { color: var(--gold); font-size: 0.8rem; letter-spacing: 0.2em; margin-bottom: 1.2rem; }
+    .test-quote { font-family: var(--serif); font-style: italic; font-size: 1rem; color: var(--cream2); line-height: 1.75; margin-bottom: 1.5rem; }
+    .test-name { font-size: 0.82rem; color: var(--white); font-weight: 500; }
+    .test-role { font-size: 0.72rem; color: rgba(245,240,235,0.45); }
+
+    .faq { background: var(--black); }
+    .faq-list { max-width: 720px; margin: 3rem auto 0; }
+    .faq-item { border-bottom: 1px solid rgba(201,168,76,0.12); }
+    .faq-q { width: 100%; text-align: left; background: none; border: none; color: var(--cream); padding: 1.6rem 0; font-family: var(--sans); font-size: 0.95rem; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+    .faq-q:hover { color: var(--gold); }
+    .faq-icon { color: var(--gold); font-size: 1rem; transition: transform 0.3s; flex-shrink: 0; }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height 0.4s ease; }
+    .faq-a p { font-size: 0.92rem; color: rgba(245,240,235,0.65); line-height: 1.85; padding-bottom: 1.5rem; }
+    .faq-item.open .faq-a { max-height: 300px; }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+    .cta-section { background: var(--gold); text-align: center; padding: 6rem 2rem; }
+    .cta-section .section-title { color: var(--black); }
+    .cta-section .section-title em { color: rgba(8,8,8,0.5); }
+    .cta-section .section-body { color: rgba(8,8,8,0.6); max-width: 540px; margin: 0 auto 2.5rem; }
+    .btn-dark { display: inline-block; padding: 1.1rem 2.8rem; background: var(--black); color: var(--gold); font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; text-decoration: none; transition: background 0.25s, transform 0.2s; margin-right: 0.5rem; }
+    .btn-dark:hover { background: #1a1a1a; transform: translateY(-2px); }
+    .btn-outline-dark { display: inline-block; padding: 1.1rem 2.4rem; background: transparent; color: var(--black); border: 1px solid rgba(8,8,8,0.4); font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; text-decoration: none; transition: background 0.25s; }
+    .btn-outline-dark:hover { background: rgba(8,8,8,0.08); }
+
+    footer { background: var(--black); padding: 3.5rem 2rem 2rem; border-top: 1px solid rgba(201,168,76,0.1); }
+    .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 2rem; }
+    .footer-logo { font-family: var(--serif); font-size: 1.1rem; color: var(--gold); text-decoration: none; letter-spacing: 0.15em; }
+    .footer-links { display: flex; gap: 2rem; flex-wrap: wrap; }
+    .footer-links a { font-size: 0.78rem; color: rgba(245,240,235,0.4); text-decoration: none; letter-spacing: 0.1em; text-transform: uppercase; transition: color 0.25s; }
+    .footer-links a:hover { color: var(--cream); }
+    .footer-copy { font-size: 0.72rem; color: rgba(245,240,235,0.25); }
+
+    @media (max-width: 900px) {
+      nav { padding: 1.25rem 1.5rem; }
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .hero-grid, .for-who-grid { grid-template-columns: 1fr; gap: 3rem; }
+      .chapters-grid, .test-grid { grid-template-columns: 1fr; }
+      section { padding: 5rem 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <span class="nav-logo-main">UNDIVIDED</span>
+      <span class="nav-logo-sub">by Minutes Leung</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html#doctrine">The Doctrine</a>
+      <a href="shop.html">Offerings</a>
+      <a href="consulting.html">Advisory</a>
+      <a href="coaching.html" class="nav-cta">Apply</a>
+    </div>
+    <div class="hamburger" onclick="document.getElementById('mob').classList.add('open')">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mob">
+    <button class="mobile-close" onclick="document.getElementById('mob').classList.remove('open')">✕</button>
+    <a href="index.html#doctrine" onclick="document.getElementById('mob').classList.remove('open')">The Doctrine</a>
+    <a href="shop.html" onclick="document.getElementById('mob').classList.remove('open')">Offerings</a>
+    <a href="consulting.html" onclick="document.getElementById('mob').classList.remove('open')">Advisory</a>
+    <a href="coaching.html" onclick="document.getElementById('mob').classList.remove('open')">Apply</a>
+  </div>
+
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <img src="images/book-cover.jpg" alt="The Sovereign Founder by Minutes Leung" class="book-cover-img" onerror="this.outerHTML='<div style=\'width:100%;max-width:380px;aspect-ratio:6/9;background:var(--black2);border:2px dashed rgba(201,168,76,0.25);display:flex;align-items:center;justify-content:center;box-shadow:16px 16px 60px rgba(0,0,0,0.7)\'><p style=\'font-size:0.68rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(201,168,76,0.4);text-align:center;padding:1rem\'>Upload book-cover.jpg</p></div>'" />
+      </div>
+      <div>
+        <span class="origin-badge">The Origin Document · UNDIVIDED</span>
+        <p class="section-eyebrow">The Book</p>
+        <h1 class="section-title">The Sovereign<br><em>Founder</em></h1>
+        <p class="book-subtitle">Money Magic and AI for Burned-Out Builders Ready to Wake Up</p>
+        <div class="sig-line"></div>
+        <p class="section-body" style="margin-bottom:1.4rem">This is where UNDIVIDED began. Written before the doctrine had a name — but carrying every law within it. The Sovereign Founder is the origin document: the first full transmission of the idea that you were not built to choose, and that building from a divided self was always the wrong game.</p>
+        <div class="pull-quote">
+          <p>"Sovereign wealth isn't built by doing more. It's built by becoming the person money flows to — and that person is whole."</p>
+        </div>
+        <p class="section-body" style="margin-bottom:2.4rem">Spanning money psychology, AI automation, and energetic architecture — this is the book that bridges what no one else has dared to connect. Read it as the philosophical foundation. Then step into the ecosystem when you're ready to build.</p>
+        <div style="display:flex;gap:1.2rem;flex-wrap:wrap">
+          <a href="https://www.amazon.com/Sovereign-Founder-Money-Burned-Out-Builders/dp/B0H1GH25B6/ref=sr_1_1?crid=3SOB77LV1MH6B&dib=eyJ2IjoiMSJ9.ZzWtqA7vBMqYBwls_Q2Vzg.2VjmkI1cdQ-lFTFXmJwImvGD7L-JeygRFtLR9Kjjz5k&dib_tag=se&keywords=the+sovereign+founder+minutes+leung&qid=1782439933&sprefix=the+sovereign+founder+minutes+leu%2Caps%2C343&sr=8-1" class="btn-primary" target="_blank" rel="noopener">Get it on Amazon →</a>
+          <a href="index.html#offers" class="btn-ghost">See All Offerings</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="what-inside">
+    <div class="container">
+      <div style="text-align:center;max-width:640px;margin:0 auto">
+        <p class="section-eyebrow">What This Book Covers</p>
+        <h2 class="section-title">Three worlds.<br><em>One doctrine.</em></h2>
+        <p class="section-body">The Sovereign Founder was written at the intersection of three disciplines that institutions had told Minutes to keep separate. This is the book that refused.</p>
+      </div>
+      <div class="chapters-grid">
+        <div class="chapter-card">
+          <span class="chapter-num">Part One</span>
+          <h3 class="chapter-title">Money Magic</h3>
+          <p class="chapter-body">The psychology, energy, and architecture of wealth. Why certain people have a different relationship to money — and how to build one. What institutional finance taught Minutes, and what it couldn't.</p>
+        </div>
+        <div class="chapter-card">
+          <span class="chapter-num">Part Two</span>
+          <h3 class="chapter-title">AI for Builders</h3>
+          <p class="chapter-body">How to use AI without becoming what you're afraid of. Automation architecture for founders who don't want to lose the human edge. The conscious integration of tools that are changing everything.</p>
+        </div>
+        <div class="chapter-card">
+          <span class="chapter-num">Part Three</span>
+          <h3 class="chapter-title">The Wake-Up</h3>
+          <p class="chapter-body">What burnout is actually telling you. The energetic practices that form the foundation beneath the strategy. Why becoming first is the law of sequence that governs everything else.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="for-who">
+    <div class="container">
+      <div class="for-who-grid">
+        <div>
+          <p class="section-eyebrow">Who This Is For</p>
+          <h2 class="section-title">Burned-out builders<br><em>ready to wake up.</em></h2>
+          <div class="sig-line"></div>
+          <ul class="check-list">
+            <li>Founders who are winning on paper but empty inside</li>
+            <li>Finance and wealth professionals who feel the split between their work and their inner life</li>
+            <li>Entrepreneurs integrating AI who don't want to lose their human edge</li>
+            <li>Anyone who has been told their spiritual life and their business don't belong together</li>
+            <li>Those ready to understand what the Division Tax has cost them — and how to stop paying it</li>
+          </ul>
+          <a href="https://www.amazon.com/Sovereign-Founder-Money-Burned-Out-Builders/dp/B0H1GH25B6/ref=sr_1_1?crid=3SOB77LV1MH6B&dib=eyJ2IjoiMSJ9.ZzWtqA7vBMqYBwls_Q2Vzg.2VjmkI1cdQ-lFTFXmJwImvGD7L-JeygRFtLR9Kjjz5k&dib_tag=se&keywords=the+sovereign+founder+minutes+leung&qid=1782439933&sprefix=the+sovereign+founder+minutes+leu%2Caps%2C343&sr=8-1" class="btn-primary" target="_blank" rel="noopener">Get The Sovereign Founder on Amazon →</a>
+        </div>
+        <div>
+          <p class="section-eyebrow">From the Author</p>
+          <p style="font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var(--cream2);line-height:1.75;margin-bottom:1.5rem;border-left:2px solid var(--gold);padding:1.2rem 1.8rem;background:rgba(201,168,76,0.05)">"I wrote this book while I was still holding all three worlds — the trading floor, the breathwork circle, the AI build. I wrote it because there was no book for the person who refused to choose. This is that book."</p>
+          <p class="section-body" style="margin-bottom:1.4rem">The Sovereign Founder is the first full articulation of what became UNDIVIDED. Every four-law doctrine, every pillar, every offer in the ecosystem can be traced back to what is first expressed here — imperfectly, honestly, and whole.</p>
+          <p style="font-size:0.78rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold);font-weight:500">— Minutes Leung, Author</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <div class="container">
+      <div style="text-align:center;max-width:580px;margin:0 auto">
+        <p class="section-eyebrow">Reader Reviews</p>
+        <h2 class="section-title">What the book<br><em>unlocked</em></h2>
+      </div>
+      <div class="test-grid">
+        <div class="test-card">
+          <div class="test-stars">★ ★ ★ ★ ★</div>
+          <p class="test-quote">"This book named something I'd been experiencing for years but couldn't articulate. The Division Tax section alone was worth ten times the price — it completely reframed how I see my returns."</p>
+          <p class="test-name">James L.</p>
+          <p class="test-role">CEO, F&B Group</p>
+        </div>
+        <div class="test-card">
+          <div class="test-stars">★ ★ ★ ★ ★</div>
+          <p class="test-quote">"I've read every business book. None of them have dared to go where this one goes. The AI and money chapters are practically useful — the wake-up chapter changed something in me permanently."</p>
+          <p class="test-name">Sofia R.</p>
+          <p class="test-role">Director, Private Wealth Management</p>
+        </div>
+        <div class="test-card">
+          <div class="test-stars">★ ★ ★ ★ ★</div>
+          <p class="test-quote">"I read it on a flight and spent the landing writing a 3-page memo to myself. This is not a book you read. It's a book that reads you."</p>
+          <p class="test-name">David K.</p>
+          <p class="test-role">Co-Founder, SaaS Startup</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="container">
+      <div style="text-align:center;max-width:580px;margin:0 auto">
+        <p class="section-eyebrow">Common Questions</p>
+        <h2 class="section-title">What you may<br><em>be wondering</em></h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFAQ(this)">What is The Sovereign Founder about? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>The Sovereign Founder is a business and philosophy book spanning money psychology, AI automation, and energetic practice. It was written for founders and builders who feel split between their ambition and their inner life — and who are ready to stop choosing. It is the origin document of the UNDIVIDED movement.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFAQ(this)">Is it practical or philosophical? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Both. The AI and money sections include frameworks, prompts, and exercises you can use immediately. The philosophical sections — on the Division Tax, on the Law of Wholeness, on what burnout is actually telling you — are the foundation that makes the practical sections work.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFAQ(this)">Do I need to be a founder to read this? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>No. The word 'founder' in the title means something broader than 'startup founder'. It refers to anyone in the process of founding a life — building something from the ground up with intention. If you've been told to choose between your ambition and your inner life, this book is for you.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFAQ(this)">Where can I get the book? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>The Sovereign Founder is available on Amazon in paperback and Kindle formats. Click either button on this page to go directly to the Amazon listing.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFAQ(this)">What comes after the book? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>The book is the origin document — the philosophy in full. The ecosystem that follows includes the free Division Index diagnostic, UNDIVIDED Foundations ($197), The Undivided 7 ($555), and The Undivided Circle (12-week Practitioner cohort, $7,500). Visit the Offerings page to see the full path.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <p class="section-eyebrow" style="color:rgba(8,8,8,0.5)">The Origin Document</p>
+      <h2 class="section-title">Start with the book.<br><em>Enter the movement.</em></h2>
+      <p class="section-body">Available on Amazon. When you're ready to go deeper, the UNDIVIDED ecosystem is waiting.</p>
+      <a href="https://www.amazon.com/Sovereign-Founder-Money-Burned-Out-Builders/dp/B0H1GH25B6/ref=sr_1_1?crid=3SOB77LV1MH6B&dib=eyJ2IjoiMSJ9.ZzWtqA7vBMqYBwls_Q2Vzg.2VjmkI1cdQ-lFTFXmJwImvGD7L-JeygRFtLR9Kjjz5k&dib_tag=se&keywords=the+sovereign+founder+minutes+leung&qid=1782439933&sprefix=the+sovereign+founder+minutes+leu%2Caps%2C343&sr=8-1" class="btn-dark" target="_blank" rel="noopener">Get it on Amazon →</a>
+      <a href="index.html#offers" class="btn-outline-dark">Explore the Ecosystem</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <a href="index.html" class="footer-logo">UNDIVIDED</a>
+      <div class="footer-links">
+        <a href="shop.html">All Offerings</a>
+        <a href="bundle.html">UNDIVIDED Foundations</a>
+        <a href="group.html">The Undivided 7</a>
+        <a href="coaching.html">The Undivided Circle</a>
+        <a href="consulting.html">Advisory</a>
+      </div>
+      <p class="footer-copy">© 2026 Minutes Leung · UNDIVIDED</p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleFAQ(btn) {
+      const item = btn.closest('.faq-item');
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+      if (!wasOpen) item.classList.add('open');
+    }
+  </script>
+</body>
+</html>

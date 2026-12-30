@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UNDIVIDED Advisory — Corporate &amp; Done-For-You | Minutes Leung</title>
+  <meta name="description" content="Done-for-you integration for organisations and leaders. Corporate consulting, keynotes, and the outer architecture built and installed. From $25,000. Tied to Inner Capital." />
+  <meta property="og:title" content="UNDIVIDED Advisory" />
+  <meta property="og:description" content="Integration for organisations. Done for you. From $25,000." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/undivided.css" />
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="nav-logo"><span class="nav-logo-main">UNDIVIDED</span><span class="nav-logo-sub">by Minutes Leung</span></a>
+    <div class="nav-links">
+      <a href="manifesto.html">Manifesto</a>
+      <a href="integration.html">Integration</a>
+      <a href="inner-capital.html">Inner Capital</a>
+      <a href="division-index.html">Division Index</a>
+      <a href="#enquire" class="nav-cta">Enquire</a>
+    </div>
+    <div class="hamburger" onclick="document.getElementById('mm').classList.add('open')"><span></span><span></span><span></span></div>
+  </nav>
+  <div class="mobile-menu" id="mm">
+    <button class="mobile-close" onclick="document.getElementById('mm').classList.remove('open')">✕</button>
+    <a href="index.html">Home</a><a href="manifesto.html">Manifesto</a><a href="integration.html">Integration</a><a href="inner-capital.html">Inner Capital</a><a href="division-index.html">Division Index</a><a href="speaking.html">Speaking</a>
+  </div>
+
+  <header class="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-inner">
+      <span class="price-badge">Corporate · Done-For-You · From $25,000</span>
+      <h1>UNDIVIDED <em>Advisory</em></h1>
+      <p class="tagline">Done-for-you integration for organisations and leaders. We build and install the outer architecture, and diagnose the division quietly taxing your team — delivered in the language of risk, performance and return, not enlightenment.</p>
+      <div class="hero-ctas">
+        <a href="#enquire" class="btn-gold">Enquire</a>
+        <a href="inner-capital.html" class="btn-ghost">See Inner Capital →</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="band"><div class="container"><p class="pull">"A divided leadership team pays the same tax a divided person does — silently, and at scale."</p></div></section>
+
+  <section>
+    <div class="container center"><p class="eyebrow">What We Do</p><h2 class="section-title">Integration, <em>installed</em></h2>
+    <p class="section-intro">Three ways organisations and leaders work with UNDIVIDED — from a single stage to a full done-for-you build.</p></div>
+    <div class="container">
+      <div class="includes">
+        <div class="inc"><div class="n">01 · Diagnose</div><h4>The Organisational Division Index</h4><p>Administer the Index across a leadership team and surface where division is costing you — in retention, judgment and decision quality. A leadership-risk diagnostic in the language of the boardroom.</p></div>
+        <div class="inc"><div class="n">02 · Build</div><h4>Done-For-You Integration</h4><p>We build and install the outer architecture — systems, automation, AI and the content engine — for founders and teams who want it done, not taught.</p></div>
+        <div class="inc"><div class="n">03 · Speak</div><h4>Keynotes &amp; Offsites</h4><p>The Integration Age, brought into the room — for boards, executive teams and conferences ready to lead from wholeness. See the <a href="speaking.html" style="color:var(--teal2)">Speaking page</a>.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="container center"><p class="eyebrow">Capital Arm</p><h2 class="section-title">And when the builder <em>is</em> the asset</h2>
+    <p class="section-intro">For founders, funds and family offices, advisory extends into <a href="inner-capital.html" style="color:var(--teal2)">Inner Capital</a> — where we diligence the builder, not just the company, and back the becoming.</p></div>
+    <div class="container center"><a href="inner-capital.html" class="btn-ghost">Explore Inner Capital →</a></div>
+  </section>
+
+  <section>
+    <div class="container center"><p class="eyebrow">Who It's For</p><h2 class="section-title">For organisations that suspect the <em>human is the variable</em></h2></div>
+    <div class="container">
+      <ul class="whofor">
+        <li>Leadership teams paying an invisible Division Tax in burnout, attrition and blunted judgment.</li>
+        <li>Founders who want the outer architecture built and installed — not another course.</li>
+        <li>Boards and conferences ready for a keynote that speaks fluently to the CFO and the inner life.</li>
+        <li>Funds and family offices who want the founder diligenced, not just the deck.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="price-cta" id="enquire">
+    <div class="container narrow">
+      <p class="eyebrow center">Enquire</p>
+      <h2>Bring integration <em>in-house.</em></h2>
+      <p>Tell us about your organisation and what you're facing. Engagements begin at $25,000 and are scoped personally — reviewed by Minutes directly.</p>
+      <form class="applyform" onsubmit="return sendEnq(event)">
+        <input type="text" id="nm" placeholder="Your name" required />
+        <input type="text" id="org" placeholder="Organisation" />
+        <input type="email" id="em" placeholder="Work email" required />
+        <select id="typ">
+          <option value="">What are you exploring?</option>
+          <option>Organisational Division Index</option>
+          <option>Done-For-You integration build</option>
+          <option>Keynote / offsite</option>
+          <option>Inner Capital / founder diligence</option>
+        </select>
+        <textarea id="msg" placeholder="What's the situation you're navigating?"></textarea>
+        <button type="submit" class="btn-gold" style="width:100%;text-align:center;cursor:pointer;">Send Enquiry →</button>
+      </form>
+      <p class="guarantee">Reviewed personally · Engagements from $25,000 · Nothing here is an offer of securities or investment advice</p>
+    </div>
+  </section>
+
+  <footer>
+    <a href="index.html" class="logo">UNDIVIDED</a>
+    <p class="fnote">© 2026 Minutes Leung · UNDIVIDED. All rights reserved.</p>
+    <div class="fl"><a href="shop.html">Offerings</a><a href="manifesto.html">Manifesto</a><a href="inner-capital.html">Inner Capital</a><a href="speaking.html">Speaking</a><a href="division-index.html">Division Index</a></div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.faq-q').forEach(function(b){b.onclick=function(){var i=b.parentElement;i.classList.toggle('open');var a=i.querySelector('.faq-a');a.style.maxHeight=i.classList.contains('open')?a.scrollHeight+'px':null;};});
+    function sendEnq(e){e.preventDefault();var n=document.getElementById('nm').value,o=document.getElementById('org').value,em=document.getElementById('em').value,t=document.getElementById('typ').value,m=document.getElementById('msg').value;var body='Name: '+n+'%0D%0AOrganisation: '+o+'%0D%0AEmail: '+em+'%0D%0AExploring: '+t+'%0D%0A%0D%0ASituation:%0D%0A'+encodeURIComponent(m);window.location.href='mailto:info@minutesleung.com?subject='+encodeURIComponent('UNDIVIDED Advisory Enquiry — '+(o||n))+'&body='+body;return false;}
+  </script>
+</body>
+</html>
