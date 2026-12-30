@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>UNDIVIDED — Minutes Leung</title>
-  <meta name="description" content="You were told to choose. You don't have to. UNDIVIDED is the movement, the method, and the life's work of Minutes Leung — for those who refuse the false binary." />
-  <meta property="og:title" content="UNDIVIDED — Minutes Leung" />
-  <meta property="og:description" content="You were told to choose. You don't have to." />
-  <meta property="og:image" content="images/og-image.jpg" />
+  <title>Minutes Leung — Coaching, UNDIVIDED 不二 & Corporate AI Strategy</title>
+  <meta name="description" content="Minutes Leung offers personal coaching and UNDIVIDED 不二, and corporate and AI strategy consultancy through Ra Arc Capital and Ventural8." />
+  <meta property="og:title" content="Minutes Leung — Coaching, UNDIVIDED 不二 & Corporate AI Strategy" />
+  <meta property="og:description" content="Personal coaching and UNDIVIDED 不二 for individuals. Corporate and AI strategy consultancy for organisations." />
+  <meta property="og:image" content="https://minutesleung.com/images/og-image.jpg" />
   <meta property="og:url" content="https://minutesleung.com/" />
   <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://minutesleung.com/" />
   <link rel="icon" type="image/png" href="images/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -34,9 +35,9 @@
     nav.scrolled { padding: 0.9rem 4rem; }
     .nav-logo { text-decoration: none; display: flex; flex-direction: column; gap: 0.05rem; }
     .nav-logo-main { font-family: var(--serif); font-size: 1.15rem; letter-spacing: 0.2em; color: var(--gold); font-weight: 500; line-height: 1; }
-    .nav-logo-sub { font-size: 0.58rem; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(201,168,76,0.45); font-weight: 400; }
-    .nav-links { display: flex; gap: 2.5rem; align-items: center; }
-    .nav-links a { font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cream); text-decoration: none; font-weight: 400; transition: color 0.25s; }
+    .nav-logo-sub { font-size: 0.58rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(201,168,76,0.45); font-weight: 400; }
+    .nav-links { display: flex; gap: 1.6rem; align-items: center; }
+    .nav-links a { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--cream); text-decoration: none; font-weight: 400; transition: color 0.25s; }
     .nav-links a:hover { color: var(--gold); }
     .nav-cta { background: transparent; border: 1px solid var(--gold); color: var(--gold) !important; padding: 0.55rem 1.4rem; font-size: 0.75rem !important; transition: background 0.25s, color 0.25s !important; }
     .nav-cta:hover { background: var(--gold) !important; color: var(--black) !important; }
@@ -49,24 +50,41 @@
     .mobile-close { position: absolute; top: 2rem; right: 2rem; background: none; border: none; color: var(--cream); font-size: 1.5rem; cursor: pointer; }
 
     /* ─── HERO ─── */
-    .hero { position: relative; min-height: 100vh; display: flex; align-items: center; justify-content: center; overflow: hidden; text-align: center; }
+    .hero { position: relative; min-height: 62vh; display: flex; align-items: center; justify-content: center; overflow: hidden; text-align: center; padding: 8.5rem 2rem 4.5rem; }
     .hero-bg { position: absolute; inset: 0; background: var(--black); }
     .hero-glow { position: absolute; inset: 0; pointer-events: none; z-index: 1; background: radial-gradient(ellipse 70% 55% at 50% 45%, rgba(26,154,154,0.13) 0%, transparent 65%), radial-gradient(ellipse 40% 30% at 30% 60%, rgba(0,212,212,0.06) 0%, transparent 60%), radial-gradient(ellipse 50% 40% at 70% 35%, rgba(201,168,76,0.05) 0%, transparent 60%); }
     .hero-overlay { position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(8,8,8,0.55) 0%, rgba(8,8,8,0.3) 40%, rgba(8,8,8,0.7) 80%, rgba(8,8,8,1) 100%); }
     .hero-content { position: relative; z-index: 2; max-width: 900px; padding: 0 2rem; }
     .hero-eyebrow { font-size: 0.68rem; letter-spacing: 0.35em; text-transform: uppercase; color: var(--gold); margin-bottom: 2rem; font-weight: 400; }
-    .hero h1 { font-family: var(--serif); font-size: clamp(3rem, 7vw, 6rem); font-weight: 400; line-height: 1.08; letter-spacing: -0.01em; color: var(--white); margin-bottom: 1.8rem; }
+    .hero h1 { font-family: var(--serif); font-size: clamp(2.6rem, 6vw, 4.6rem); font-weight: 400; line-height: 1.08; letter-spacing: -0.01em; color: var(--white); margin-bottom: 1.4rem; }
     .hero h1 em { font-style: italic; color: var(--gold); }
-    .hero-sub { font-size: 1.08rem; color: rgba(245,240,235,0.72); max-width: 580px; margin: 0 auto 3rem; line-height: 1.85; }
+    .hero-sub { font-size: 1.08rem; color: rgba(245,240,235,0.72); max-width: 580px; margin: 0 auto; line-height: 1.85; }
     .hero-btns { display: flex; gap: 1.2rem; justify-content: center; flex-wrap: wrap; }
     .btn-primary { display: inline-block; padding: 1rem 2.4rem; background: var(--gold); color: var(--black); font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; text-decoration: none; transition: background 0.25s, transform 0.2s; }
     .btn-primary:hover { background: var(--gold2); transform: translateY(-2px); }
     .btn-ghost { display: inline-block; padding: 1rem 2.4rem; background: transparent; color: var(--cream); border: 1px solid rgba(245,240,235,0.35); font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 400; text-decoration: none; transition: border-color 0.25s, color 0.25s; }
     .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
-    .scroll-indicator { position: absolute; bottom: 2.5rem; left: 50%; transform: translateX(-50%); z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; }
+    .scroll-indicator { position: absolute; bottom: 1.4rem; left: 50%; transform: translateX(-50%); z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; }
     .scroll-indicator span { font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase; color: rgba(201,168,76,0.5); }
     .scroll-line { width: 1px; height: 50px; background: linear-gradient(to bottom, var(--gold), transparent); animation: scrollPulse 2s ease-in-out infinite; }
     @keyframes scrollPulse { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+
+    /* ─── 2-DOOR HUB ─── */
+    .doors { background: var(--black); padding: 4.5rem 2rem 5rem; border-bottom: 1px solid rgba(201,168,76,0.1); }
+    .doors-header { text-align: center; max-width: 680px; margin: 0 auto 2.8rem; }
+    .doors-header .section-body { margin: 0 auto; text-align: center; }
+    .doors-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    .door-card { background: var(--black2); border: 1px solid rgba(201,168,76,0.18); padding: 2.6rem 2.4rem 2.4rem; display: flex; flex-direction: column; min-height: 100%; }
+    .door-card:hover { border-color: rgba(201,168,76,0.4); }
+    .door-label { font-size: 0.65rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 1rem; }
+    .door-title { font-family: var(--serif); font-size: clamp(1.45rem, 2.4vw, 1.9rem); font-weight: 400; color: var(--white); line-height: 1.25; margin-bottom: 0.45rem; }
+    .door-sub { font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(201,168,76,0.7); margin-bottom: 1.1rem; }
+    .door-body { font-size: 0.95rem; color: rgba(245,240,235,0.68); line-height: 1.8; margin-bottom: 1.6rem; }
+    .door-links { display: flex; flex-direction: column; gap: 0.55rem; margin-bottom: 1.6rem; }
+    .door-links a { color: var(--cream); text-decoration: none; font-size: 0.9rem; border-bottom: 1px solid rgba(201,168,76,0.12); padding-bottom: 0.45rem; transition: color 0.25s, border-color 0.25s; }
+    .door-links a:hover { color: var(--gold); border-color: rgba(201,168,76,0.45); }
+    .door-note { font-size: 0.75rem; color: rgba(245,240,235,0.42); letter-spacing: 0.04em; margin-top: 1rem; }
+    .door-card .btn-primary, .door-card .btn-ghost { text-align: center; margin-top: auto; }
 
     /* ─── TICKER ─── */
     .ticker { background: var(--gold); overflow: hidden; white-space: nowrap; padding: 0.85rem 0; }
@@ -212,7 +230,13 @@
       nav.scrolled { padding: 0.9rem 1.5rem; }
       .nav-links { display: none; }
       .hamburger { display: flex; }
-      .intro-grid, .book-grid, .podcast-grid, .lead-grid { grid-template-columns: 1fr; gap: 3rem; }
+      .intro-grid, .book-grid, .podcast-grid, .lead-grid, .doors-grid { grid-template-columns: 1fr; gap: 3rem; }
+      .doors { padding: 3.5rem 1.5rem 4rem; }
+      .door-card { padding: 2rem 1.5rem; }
+      .hero { min-height: 56vh; padding: 7.5rem 1.5rem 3.5rem; }
+      .nav-logo-main { letter-spacing: 0.12em; font-size: 1.02rem; }
+      .nav-logo-sub { letter-spacing: 0.08em; font-size: 0.52rem; }
+      .mobile-menu a { font-size: 1.35rem; text-align: center; padding: 0 1.5rem; }
       .proof-grid { grid-template-columns: repeat(2, 1fr); }
       .proof-item:nth-child(2) { border-right: none; }
       .laws-grid, .age-grid { grid-template-columns: 1fr; }
@@ -231,16 +255,14 @@
 
   <nav id="mainNav">
     <a href="index.html" class="nav-logo">
-      <span class="nav-logo-main">UNDIVIDED</span>
-      <span class="nav-logo-sub">by Minutes Leung</span>
+      <span class="nav-logo-main">MINUTES LEUNG</span>
+      <span class="nav-logo-sub">Coaching · UNDIVIDED 不二 · Consultancy</span>
     </a>
     <div class="nav-links">
-      <a href="manifesto.html">Manifesto</a>
-      <a href="integration.html">Integration</a>
-      <a href="division-index.html">Division Index</a>
-      <a href="speaking.html">Speaking</a>
-      <a href="inner-capital.html">Inner Capital</a>
-      <a href="coaching.html" class="nav-cta">Apply</a>
+      <a href="#personal">Coaching &amp; UNDIVIDED 不二</a>
+      <a href="#corporate">Corporate &amp; AI</a>
+      <a href="#story">About</a>
+      <a href="https://x.com/minleung523" target="_blank" rel="noopener">X (@minleung523)</a>
     </div>
     <div class="hamburger" id="hamburger" onclick="openMenu()">
       <span></span><span></span><span></span>
@@ -249,13 +271,10 @@
 
   <div class="mobile-menu" id="mobileMenu">
     <button class="mobile-close" onclick="closeMenu()">✕</button>
-    <a href="manifesto.html" onclick="closeMenu()">Manifesto</a>
-    <a href="integration.html" onclick="closeMenu()">Integration</a>
-    <a href="division-index.html" onclick="closeMenu()">Division Index</a>
-    <a href="speaking.html" onclick="closeMenu()">Speaking</a>
-    <a href="inner-capital.html" onclick="closeMenu()">Inner Capital</a>
-    <a href="book.html" onclick="closeMenu()">Book</a>
-    <a href="coaching.html" onclick="closeMenu()">Apply</a>
+    <a href="#personal" onclick="closeMenu()">Coaching &amp; UNDIVIDED 不二</a>
+    <a href="#corporate" onclick="closeMenu()">Corporate &amp; AI</a>
+    <a href="#story" onclick="closeMenu()">About</a>
+    <a href="https://x.com/minleung523" target="_blank" rel="noopener" onclick="closeMenu()">X (@minleung523)</a>
   </div>
 
   <!-- HERO -->
@@ -266,17 +285,53 @@
     <div class="hero-glow"></div>
     <div class="hero-overlay"></div>
     <div class="hero-content">
-      <p class="hero-eyebrow">The Integration Age · UNDIVIDED by Minutes Leung</p>
-      <h1>You were told<br>to <em>choose.</em><br>You don't have to.</h1>
-      <p class="hero-sub">Business or spirituality. Ambition or peace. Power or wisdom. UNDIVIDED is the movement, the method, and the life's work for those who refuse the false binary — and are ready to build from a whole self.</p>
-      <div class="hero-btns">
-        <a href="division-index.html" class="btn-primary">Find Your Integration Score — Free</a>
-        <a href="manifesto.html" class="btn-ghost">Read the Manifesto</a>
-      </div>
+      <p class="hero-eyebrow">@minleung523</p>
+      <h1>Minutes Leung</h1>
+      <p class="hero-sub">Founder and coach with 20+ years in institutional finance. Choose the path that brings you here.</p>
     </div>
     <div class="scroll-indicator">
       <span>Scroll</span>
       <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- 2-DOOR HUB -->
+  <section class="doors" id="hub">
+    <div class="container">
+      <div class="doors-header">
+        <p class="section-eyebrow">Two ways to work together</p>
+        <h2 class="section-title">How can I <em>help you?</em></h2>
+      </div>
+      <div class="doors-grid">
+        <article class="door-card" id="personal">
+          <p class="door-label">01 · For individuals</p>
+          <h3 class="door-title">Personal Coaching, Coaching Container &amp; UNDIVIDED 不二</h3>
+          <p class="door-body">Personal coaching, a guided coaching container, and the UNDIVIDED 不二 practice for individuals who want to bring their work and inner life together.</p>
+          <div class="door-links">
+            <a href="coaching.html">Explore the Coaching Container</a>
+            <a href="https://minutesleung.substack.com" target="_blank" rel="noopener">Read UNDIVIDED 不二 on Substack</a>
+            <a href="shop.html">Shop Digital Offers</a>
+            <a href="bundle.html">UNDIVIDED Foundations — $197</a>
+            <a href="magic-money.html">Money Magic Decoded — $397</a>
+            <a href="course.html">Automate Your Empire — $997</a>
+            <a href="manifesto.html">Explore UNDIVIDED 不二</a>
+            <a href="division-index.html">Take the Free Division Index</a>
+          </div>
+          <a href="mailto:info@minutesleung.com" class="btn-primary">Email info@minutesleung.com</a>
+        </article>
+        <article class="door-card" id="corporate">
+          <p class="door-label">02 · For organisations</p>
+          <h3 class="door-title">Corporate &amp; AI Strategy Consultancy</h3>
+          <p class="door-sub">Ra Arc Capital / Ventural8</p>
+          <p class="door-body">Corporate strategy, AI adoption and automation consultancy, and executive workshops and keynotes for leadership teams and organisations.</p>
+          <div class="door-links">
+            <a href="consulting.html">Explore Corporate Consultancy</a>
+            <a href="speaking.html">Keynotes &amp; Speaking</a>
+          </div>
+          <a href="mailto:info@raarccapital.com?subject=Corporate%20%26%20AI%20Strategy%20Consultancy" class="btn-primary">Contact info@raarccapital.com</a>
+          <p class="door-note">Services are limited to business consultancy.</p>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -637,7 +692,8 @@
           <a href="https://linkedin.com/in/minutesleung" target="_blank" rel="noopener">LinkedIn</a>
           <a href="https://instagram.com/minutesleung" target="_blank" rel="noopener">Instagram</a>
           <a href="https://open.spotify.com/show/5HjaSD6w9AI2nLfwkGlNZE" target="_blank" rel="noopener">Podcast</a>
-          <a href="mailto:info@minutesleung.com">Email</a>
+          <a href="mailto:info@minutesleung.com">info@minutesleung.com</a>
+          <a href="mailto:info@raarccapital.com">info@raarccapital.com</a>
         </div>
       </div>
       <div class="footer-bottom">
