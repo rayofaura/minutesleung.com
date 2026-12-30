@@ -138,3 +138,12 @@ footer .scope-note{font-size:.72rem;color:rgba(245,240,235,.4);margin-top:.8rem;
 footer .fl{margin-top:1.2rem;display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;}
 footer .fl a{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(245,240,235,.6);text-decoration:none;}
 footer .fl a:hover{color:var(--gold);}
+
+/* Gold brand parity */
+.btn-primary { background:var(--gold); color:var(--black); box-shadow:none; }
+.btn-primary:hover { background:var(--gold2); box-shadow:none; }
+.pull, .whofor li::before, .ascend .pr { color:var(--gold); }
+.applyform input:focus, .applyform textarea:focus, .applyform select:focus { border-color:var(--gold2); outline:2px solid var(--gold2); outline-offset:2px; }
+.price-big span, .inc .n, .ascend .dir { color:var(--gold); }
+.guarantee, footer .fnote, .form-note, footer .scope-note { color:rgba(245,240,235,.76); }
+.nav-logo-sub { color:rgba(245,240,235,.8); font-size:.75rem; }
