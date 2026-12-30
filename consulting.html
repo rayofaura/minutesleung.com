@@ -21,14 +21,16 @@
       <a href="integration.html">Integration</a>
       <a href="consulting.html">Corporate &amp; AI</a>
       <a href="division-index.html">Division Index</a>
+      <a href="https://minutesleung.substack.com" class="substack" target="_blank" rel="noopener noreferrer">Substack: UNDIVIDED 不二</a>
       <a href="#enquire" class="nav-cta">Enquire</a>
     </div>
-    <div class="hamburger" onclick="document.getElementById('mm').classList.add('open')"><span></span><span></span><span></span></div>
+    <button type="button" class="hamburger" aria-label="Open menu" aria-controls="mm" aria-haspopup="dialog" onclick="document.getElementById('mm').showModal()"><span></span><span></span><span></span></button>
   </nav>
-  <div class="mobile-menu" id="mm">
-    <button class="mobile-close" onclick="document.getElementById('mm').classList.remove('open')">✕</button>
+  <dialog class="mobile-menu" aria-label="Navigation" id="mm">
+    <button type="button" class="mobile-close" aria-label="Close menu" onclick="this.closest('dialog').close()">✕</button>
     <a href="index.html">Home</a><a href="manifesto.html">Manifesto</a><a href="integration.html">Integration</a><a href="consulting.html">Corporate &amp; AI</a><a href="division-index.html">Division Index</a><a href="speaking.html">Speaking</a>
-  </div>
+    <a href="https://minutesleung.substack.com" class="substack" onclick="this.closest('dialog').close()" target="_blank" rel="noopener noreferrer">Substack: UNDIVIDED 不二</a>
+  </dialog>
 
   <header class="hero">
     <div class="hero-glow"></div>
@@ -95,7 +97,7 @@
     <a href="index.html" class="logo">UNDIVIDED</a>
     <p class="fnote">© 2026 Minutes Leung · UNDIVIDED. All rights reserved.</p>
     <p class="fnote">Ra Arc Capital and Ventural8 provide corporate and AI strategy consultancy only.</p>
-    <div class="fl"><a href="shop.html">Offerings</a><a href="manifesto.html">Manifesto</a><a href="consulting.html">Corporate &amp; AI</a><a href="speaking.html">Speaking</a><a href="division-index.html">Division Index</a></div>
+    <div class="fl"><a href="https://minutesleung.substack.com" class="substack" target="_blank" rel="noopener noreferrer">Substack: UNDIVIDED 不二</a><a href="shop.html">Offerings</a><a href="manifesto.html">Manifesto</a><a href="consulting.html">Corporate &amp; AI</a><a href="speaking.html">Speaking</a><a href="division-index.html">Division Index</a></div>
   </footer>
 
   <script>

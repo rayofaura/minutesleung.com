@@ -30,11 +30,29 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;}
 .hamburger span{display:block;width:24px;height:1px;background:var(--cream);transition:.3s;}
 .mobile-menu{display:none;position:fixed;inset:0;z-index:99;background:var(--black);flex-direction:column;align-items:center;justify-content:center;gap:2rem;}
-.mobile-menu.open{display:flex;}
+.mobile-menu[open]{display:flex;}
 .mobile-menu a{font-family:var(--serif);font-size:1.6rem;color:var(--cream);text-decoration:none;}
 .mobile-menu a:hover{color:var(--gold);}
 .mobile-close{position:absolute;top:2rem;right:2rem;background:none;border:none;color:var(--cream);font-size:1.5rem;cursor:pointer;}
 @media(max-width:900px){nav{padding:1rem 1.5rem}.nav-links{display:none}.hamburger{display:flex}}
+
+nav a.substack, footer a.substack { display:inline-flex; align-items:center; gap:.35em; min-height:44px; color:var(--gold); }
+nav a.substack:hover, footer a.substack:hover { color:var(--gold2); }
+@media (min-width:901px) and (max-width:1199px) {
+  nav { padding-inline:1.25rem; }
+  .nav-links { gap:1rem; }
+  .nav-links a { letter-spacing:.05em; }
+}
+@media (min-width:901px) and (max-width:1000px) {
+  .nav-links { gap:.75rem; }
+  .nav-links a { font-size:.72rem; }
+  .nav-cta { padding-inline:.8rem; }
+}
+button.hamburger { background:none; border:0; width:44px; height:44px; align-items:center; justify-content:center; }
+.mobile-menu { width:100%; height:100%; max-width:none; max-height:none; border:0; padding:4rem 1rem 1rem; gap:clamp(.5rem,3vh,2rem); justify-content:safe center; }
+.mobile-close { top:.75rem; right:1rem; width:44px; height:44px; }
+.mobile-menu a { display:flex; align-items:center; min-height:44px; flex-shrink:0; }
+.mobile-menu .substack { color:var(--gold); font-size:clamp(1.125rem,5vw,1.5rem); }
 
 /* HERO */
 .hero{position:relative;padding:11rem 1.5rem 4.5rem;text-align:center;overflow:hidden;}
@@ -135,7 +153,7 @@ footer{background:var(--black);border-top:1px solid rgba(201,168,76,.12);padding
 footer .logo{font-family:var(--serif);font-size:1.3rem;letter-spacing:.2em;color:var(--gold);text-decoration:none;}
 footer .fnote{font-size:.75rem;color:rgba(245,240,235,.45);margin-top:.8rem;}
 footer .scope-note{font-size:.72rem;color:rgba(245,240,235,.4);margin-top:.8rem;letter-spacing:.02em;}
-footer .fl{margin-top:1.2rem;display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;}
+footer .fl{align-items:center;margin-top:1.2rem;display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;}
 footer .fl a{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(245,240,235,.6);text-decoration:none;}
 footer .fl a:hover{color:var(--gold);}
 
@@ -147,3 +165,29 @@ footer .fl a:hover{color:var(--gold);}
 .price-big span, .inc .n, .ascend .dir { color:var(--gold); }
 .guarantee, footer .fnote, .form-note, footer .scope-note { color:rgba(245,240,235,.76); }
 .nav-logo-sub { color:rgba(245,240,235,.8); font-size:.75rem; }
+
+/* AI as Co-Creator */
+.workshop-page nav a, .workshop-page footer a { display:inline-flex; justify-content:center; min-height:44px; }
+.workshop-page .nav-links a, .workshop-page footer a { align-items:center; }
+.workshop-page .hero { padding-top:9rem; }
+.workshop-page .hero-glow { background:radial-gradient(ellipse at top,rgba(201,168,76,.14),transparent 68%); }
+.workshop-page h1 em { white-space:nowrap; }
+.workshop-page .tagline { margin-bottom:1rem; text-wrap:balance; }
+.workshop-page .credit { font-size:.9375rem; color:var(--gold2); text-wrap:balance; }
+.workshop-page .price-big { margin-top:1.5rem; line-height:1.3; }
+.workshop-page .btn-primary { font-size:.9375rem; text-transform:none; letter-spacing:0; padding:1rem 2rem; }
+.workshop-page .guarantee { margin-top:1rem; text-wrap:balance; }
+.workshop-page .pull { margin-bottom:2rem; font-weight:400; text-wrap:balance; }
+.workshop-page .moves, .workshop-page .move { border-color:rgba(201,168,76,.18); }
+.workshop-page .move h3, .workshop-page .inc h2 { font:500 1.35rem/1.35 var(--serif); margin-bottom:.6rem; color:var(--gold2); }
+.workshop-page .move p, .workshop-page .inc p { font-size:1rem; color:rgba(245,240,235,.8); }
+.workshop-page .section-body + h2 { margin-top:3rem; }
+@media (max-width:600px) {
+  .workshop-page .hero { padding:7rem 1rem 3rem; }
+  .workshop-page h1 { font-size:min(11vw,2.5rem); }
+  .workshop-page .tagline { font-size:1rem; line-height:1.6; }
+  .workshop-page .price-badge { letter-spacing:.14em; text-wrap:balance; }
+  .workshop-page .btn-primary { width:100%; padding-inline:.5rem; }
+  .workshop-page section { padding:3rem 1rem; }
+  .workshop-page .move, .workshop-page .inc { padding:1.25rem 1rem; gap:.75rem; }
+}
