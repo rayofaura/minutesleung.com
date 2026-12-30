@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minutes Leung — Coaching, UNDIVIDED 不二 & Corporate AI Strategy</title>
+  <meta name="description" content="Minutes Leung offers personal coaching and UNDIVIDED 不二, and corporate and AI strategy consultancy through Ra Arc Capital and Ventural8." />
+  <meta property="og:title" content="Minutes Leung — Coaching, UNDIVIDED 不二 & Corporate AI Strategy" />
+  <meta property="og:description" content="Personal coaching and UNDIVIDED 不二 for individuals. Corporate and AI strategy consultancy for organisations." />
+  <meta property="og:image" content="https://minutesleung.com/images/og-image.jpg" />
+  <meta property="og:url" content="https://minutesleung.com/" />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://minutesleung.com/" />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --black:  #080808; --black2: #111111; --black3: #1a1a1a;
+      --gold:   #C9A84C; --gold2:  #E8C96C;
+      --cream:  #F5F0EB; --cream2: #EDE7DF;
+      --teal:   #1A9A9A; --teal2:  #00D4D4;
+      --white:  #ffffff;
+      --serif: 'Playfair Display', Georgia, serif;
+      --sans:  'Inter', system-ui, sans-serif;
+      --ease: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+    html { scroll-behavior: smooth; }
+    body { background: var(--black); color: var(--cream); font-family: var(--sans); font-weight: 300; line-height: 1.7; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+
+    /* ─── NAV ─── */
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1.25rem 4rem; background: rgba(8,8,8,0.94); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(201,168,76,0.12); transition: padding 0.3s var(--ease); }
+    nav.scrolled { padding: 0.9rem 4rem; }
+    .nav-logo { text-decoration: none; display: flex; flex-direction: column; gap: 0.05rem; }
+    .nav-logo-main { font-family: var(--serif); font-size: 1.15rem; letter-spacing: 0.2em; color: var(--gold); font-weight: 500; line-height: 1; }
+    .nav-logo-sub { font-size: 0.58rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(201,168,76,0.45); font-weight: 400; }
+    .nav-links { display: flex; gap: 1.6rem; align-items: center; }
+    .nav-links a { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--cream); text-decoration: none; font-weight: 400; transition: color 0.25s; }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta { background: transparent; border: 1px solid var(--gold); color: var(--gold) !important; padding: 0.55rem 1.4rem; font-size: 0.75rem !important; transition: background 0.25s, color 0.25s !important; }
+    .nav-cta:hover { background: var(--gold) !important; color: var(--black) !important; }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+    .hamburger span { display: block; width: 24px; height: 1px; background: var(--cream); transition: 0.3s; }
+    .mobile-menu { display: none; position: fixed; inset: 0; z-index: 99; background: var(--black); flex-direction: column; align-items: center; justify-content: center; gap: 2.5rem; }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a { font-family: var(--serif); font-size: 1.8rem; color: var(--cream); text-decoration: none; transition: color 0.25s; }
+    .mobile-menu a:hover { color: var(--gold); }
+    .mobile-close { position: absolute; top: 2rem; right: 2rem; background: none; border: none; color: var(--cream); font-size: 1.5rem; cursor: pointer; }
+
+    /* ─── HERO ─── */
+    .hero { position: relative; min-height: 62vh; display: flex; align-items: center; justify-content: center; overflow: hidden; text-align: center; padding: 8.5rem 2rem 4.5rem; }
+    .hero-bg { position: absolute; inset: 0; background: var(--black); }
+    .hero-glow { position: absolute; inset: 0; pointer-events: none; z-index: 1; background: radial-gradient(ellipse 70% 55% at 50% 45%, rgba(26,154,154,0.13) 0%, transparent 65%), radial-gradient(ellipse 40% 30% at 30% 60%, rgba(0,212,212,0.06) 0%, transparent 60%), radial-gradient(ellipse 50% 40% at 70% 35%, rgba(201,168,76,0.05) 0%, transparent 60%); }
+    .hero-overlay { position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(8,8,8,0.55) 0%, rgba(8,8,8,0.3) 40%, rgba(8,8,8,0.7) 80%, rgba(8,8,8,1) 100%); }
+    .hero-content { position: relative; z-index: 2; max-width: 900px; padding: 0 2rem; }
+    .hero-eyebrow { font-size: 0.68rem; letter-spacing: 0.35em; text-transform: uppercase; color: var(--gold); margin-bottom: 2rem; font-weight: 400; }
+    .hero h1 { font-family: var(--serif); font-size: clamp(2.6rem, 6vw, 4.6rem); font-weight: 400; line-height: 1.08; letter-spacing: -0.01em; color: var(--white); margin-bottom: 1.4rem; }
+    .hero h1 em { font-style: italic; color: var(--gold); }
+    .hero-sub { font-size: 1.08rem; color: rgba(245,240,235,0.72); max-width: 580px; margin: 0 auto; line-height: 1.85; }
+    .hero-btns { display: flex; gap: 1.2rem; justify-content: center; flex-wrap: wrap; }
+    .btn-primary { display: inline-block; padding: 1rem 2.4rem; background: var(--gold); color: var(--black); font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; text-decoration: none; transition: background 0.25s, transform 0.2s; }
+    .btn-primary:hover { background: var(--gold2); transform: translateY(-2px); }
+    .btn-ghost { display: inline-block; padding: 1rem 2.4rem; background: transparent; color: var(--cream); border: 1px solid rgba(245,240,235,0.35); font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 400; text-decoration: none; transition: border-color 0.25s, color 0.25s; }
+    .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+    .scroll-indicator { position: absolute; bottom: 1.4rem; left: 50%; transform: translateX(-50%); z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; }
+    .scroll-indicator span { font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase; color: rgba(201,168,76,0.5); }
+    .scroll-line { width: 1px; height: 50px; background: linear-gradient(to bottom, var(--gold), transparent); animation: scrollPulse 2s ease-in-out infinite; }
+    @keyframes scrollPulse { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+
+    /* ─── 2-DOOR HUB ─── */
+    .doors { background: var(--black); padding: 4.5rem 2rem 5rem; border-bottom: 1px solid rgba(201,168,76,0.1); }
+    .doors-header { text-align: center; max-width: 680px; margin: 0 auto 2.8rem; }
+    .doors-header .section-body { margin: 0 auto; text-align: center; }
+    .doors-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    .door-card { background: var(--black2); border: 1px solid rgba(201,168,76,0.18); padding: 2.6rem 2.4rem 2.4rem; display: flex; flex-direction: column; min-height: 100%; }
+    .door-card:hover { border-color: rgba(201,168,76,0.4); }
+    .door-label { font-size: 0.65rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 1rem; }
+    .door-title { font-family: var(--serif); font-size: clamp(1.45rem, 2.4vw, 1.9rem); font-weight: 400; color: var(--white); line-height: 1.25; margin-bottom: 0.45rem; }
+    .door-sub { font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(201,168,76,0.7); margin-bottom: 1.1rem; }
+    .door-body { font-size: 0.95rem; color: rgba(245,240,235,0.68); line-height: 1.8; margin-bottom: 1.6rem; }
+    .door-links { display: flex; flex-direction: column; gap: 0.55rem; margin-bottom: 1.6rem; }
+    .door-links a { color: var(--cream); text-decoration: none; font-size: 0.9rem; border-bottom: 1px solid rgba(201,168,76,0.12); padding-bottom: 0.45rem; transition: color 0.25s, border-color 0.25s; }
+    .door-links a:hover { color: var(--gold); border-color: rgba(201,168,76,0.45); }
+    .door-note { font-size: 0.75rem; color: rgba(245,240,235,0.42); letter-spacing: 0.04em; margin-top: 1rem; }
+    .door-card .btn-primary, .door-card .btn-ghost { text-align: center; margin-top: auto; }
+
+    /* ─── TICKER ─── */
+    .ticker { background: var(--gold); overflow: hidden; white-space: nowrap; padding: 0.85rem 0; }
+    .ticker-inner { display: inline-flex; gap: 3rem; animation: ticker 30s linear infinite; }
+    .ticker-inner span { font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--black); font-weight: 600; }
+    .ticker-dot { color: var(--black); opacity: 0.4; }
+    @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+    /* ─── COMMON ─── */
+    section { padding: 7rem 2rem; }
+    .container { max-width: 1140px; margin: 0 auto; }
+    .section-eyebrow { font-size: 0.68rem; letter-spacing: 0.35em; text-transform: uppercase; color: var(--gold); margin-bottom: 1.2rem; font-weight: 400; }
+    .section-title { font-family: var(--serif); font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 400; line-height: 1.2; color: var(--white); margin-bottom: 1.6rem; }
+    .section-title em { font-style: italic; color: var(--gold); }
+    .section-body { font-size: 1.05rem; color: rgba(245,240,235,0.72); max-width: 600px; line-height: 1.85; }
+    .signature-line { width: 60px; height: 1px; background: var(--gold); margin-bottom: 1.6rem; }
+
+    /* ─── INTRO ─── */
+    .intro { background: var(--black2); }
+    .intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; }
+    .intro-copy .section-body { max-width: 100%; margin-bottom: 1.4rem; }
+    .credentials { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 2.4rem; }
+    .cred-pill { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; border: 1px solid rgba(201,168,76,0.35); color: var(--gold); padding: 0.35rem 0.85rem; font-weight: 500; }
+    .intro-quote { font-family: var(--serif); font-size: 1.2rem; font-style: italic; color: var(--cream2); line-height: 1.7; margin-bottom: 2rem; }
+
+    /* ─── PROOF ─── */
+    .proof { background: var(--black); border-top: 1px solid rgba(201,168,76,0.1); border-bottom: 1px solid rgba(201,168,76,0.1); }
+    .proof-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .proof-item { text-align: center; padding: 3.5rem 2rem; border-right: 1px solid rgba(201,168,76,0.1); }
+    .proof-item:last-child { border-right: none; }
+    .proof-num { font-family: var(--serif); font-size: 3rem; font-weight: 400; color: var(--gold); line-height: 1; margin-bottom: 0.6rem; }
+    .proof-label { font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(245,240,235,0.5); }
+
+    /* ─── DOCTRINE — 4 LAWS ─── */
+    .doctrine { background: var(--black2); }
+    .doctrine-header { text-align: center; max-width: 680px; margin: 0 auto 5rem; }
+    .doctrine-header .section-body { margin: 0 auto; text-align: center; }
+    .laws-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: rgba(201,168,76,0.12); border: 1px solid rgba(201,168,76,0.12); }
+    .law-card { background: var(--black2); padding: 3.5rem 3rem; transition: background 0.3s; }
+    .law-card:hover { background: var(--black3); }
+    .law-num { font-size: 0.65rem; letter-spacing: 0.3em; text-transform: uppercase; color: rgba(201,168,76,0.45); font-weight: 500; margin-bottom: 1rem; display: block; }
+    .law-title { font-family: var(--serif); font-size: 1.4rem; font-weight: 400; color: var(--white); margin-bottom: 0.4rem; }
+    .law-sub { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 1.4rem; }
+    .law-quote { font-family: var(--serif); font-style: italic; font-size: 1.05rem; color: var(--cream2); line-height: 1.65; border-left: 2px solid rgba(201,168,76,0.3); padding-left: 1.4rem; margin-bottom: 1.2rem; }
+    .law-body { font-size: 0.92rem; color: rgba(245,240,235,0.58); line-height: 1.8; }
+
+    /* ─── INTEGRATION AGE ─── */
+    .integration-age { background: var(--black); border-top: 1px solid rgba(201,168,76,0.1); }
+    .age-header { text-align: center; max-width: 760px; margin: 0 auto 5rem; }
+    .age-header .section-body { margin: 0 auto; text-align: center; }
+    .age-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: rgba(26,154,154,0.15); border: 1px solid rgba(26,154,154,0.15); }
+    .age-card { background: var(--black); padding: 3.5rem 2.5rem; transition: background 0.3s; }
+    .age-card:hover { background: var(--black2); }
+    .age-icon { font-size: 2rem; margin-bottom: 1.5rem; display: block; }
+    .age-title { font-family: var(--serif); font-size: 1.35rem; font-weight: 400; color: var(--white); margin-bottom: 0.5rem; }
+    .age-sub { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--teal); margin-bottom: 1.2rem; }
+    .age-body { font-size: 0.92rem; color: rgba(245,240,235,0.62); line-height: 1.8; }
+
+    /* ─── OFFER LADDER ─── */
+    .offers { background: var(--black2); }
+    .offers-header { text-align: center; max-width: 680px; margin: 0 auto 5rem; }
+    .offers-header .section-body { margin: 0 auto; text-align: center; }
+    .offer-ladder { display: flex; flex-direction: column; gap: 1px; border: 1px solid rgba(201,168,76,0.12); }
+    .offer-row { display: grid; grid-template-columns: 1fr 2fr auto; gap: 3rem; align-items: center; background: var(--black2); padding: 2.5rem 3rem; border-bottom: 1px solid rgba(201,168,76,0.08); transition: background 0.25s; text-decoration: none; color: inherit; }
+    .offer-row:last-child { border-bottom: none; }
+    .offer-row:hover { background: var(--black3); }
+    .offer-tier { font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 0.35rem; }
+    .offer-name { font-family: var(--serif); font-size: 1.3rem; color: var(--white); font-weight: 400; }
+    .offer-desc { font-size: 0.9rem; color: rgba(245,240,235,0.58); line-height: 1.7; }
+    .offer-price { font-family: var(--serif); font-size: 1.5rem; color: var(--gold); white-space: nowrap; text-align: right; }
+    .offer-price span { display: block; font-family: var(--sans); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(201,168,76,0.55); font-weight: 400; }
+    .offer-featured { background: rgba(201,168,76,0.06); border-left: 2px solid var(--gold); }
+
+    /* ─── BOOK ─── */
+    .book-section { background: var(--black); }
+    .book-grid { display: grid; grid-template-columns: 400px 1fr; gap: 6rem; align-items: center; }
+    .book-info .section-title { margin-bottom: 0.5rem; }
+    .book-subtitle { font-family: var(--serif); font-style: italic; font-size: 1rem; color: rgba(245,240,235,0.55); margin-bottom: 2rem; }
+    .book-pull-quote { border-left: 2px solid var(--gold); padding: 1.2rem 1.8rem; margin: 2rem 0; background: rgba(201,168,76,0.05); }
+    .book-pull-quote p { font-family: var(--serif); font-style: italic; font-size: 1.1rem; color: var(--cream2); line-height: 1.7; }
+    .origin-badge { display: inline-block; font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase; background: rgba(26,154,154,0.1); border: 1px solid rgba(26,154,154,0.25); color: var(--teal); padding: 0.4rem 1rem; margin-bottom: 1.5rem; }
+
+    /* ─── PODCAST ─── */
+    .podcast-section { background: var(--black2); border-top: 1px solid rgba(201,168,76,0.1); }
+    .podcast-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+    .podcast-embed { overflow: hidden; border: 1px solid rgba(201,168,76,0.15); }
+    .podcast-embed iframe { display: block; }
+
+    /* ─── LEAD MAGNET ─── */
+    .lead-magnet { background: var(--black); border-top: 1px solid rgba(201,168,76,0.1); }
+    .lead-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+    .lm-list { list-style: none; margin: 1.8rem 0 2.5rem; }
+    .lm-list li { display: flex; align-items: flex-start; gap: 0.8rem; padding: 0.6rem 0; border-bottom: 1px solid rgba(201,168,76,0.1); font-size: 0.92rem; color: rgba(245,240,235,0.72); }
+    .lm-list li::before { content: "✦"; color: var(--gold); font-size: 0.65rem; flex-shrink: 0; margin-top: 0.22rem; }
+    .email-form { display: flex; flex-direction: column; gap: 1rem; }
+    .form-field { background: rgba(255,255,255,0.04); border: 1px solid rgba(201,168,76,0.2); color: var(--cream); padding: 1rem 1.2rem; font-family: var(--sans); font-size: 0.9rem; font-weight: 300; outline: none; transition: border-color 0.25s; width: 100%; }
+    .form-field::placeholder { color: rgba(245,240,235,0.35); }
+    .form-field:focus { border-color: var(--gold); }
+    .form-note { font-size: 0.72rem; color: rgba(245,240,235,0.35); letter-spacing: 0.05em; margin-top: 0.25rem; }
+
+    /* ─── TESTIMONIALS ─── */
+    .testimonials { background: var(--black2); }
+    .test-header { text-align: center; margin-bottom: 4rem; }
+    .test-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+    .test-card { background: var(--black3); padding: 2.5rem; border: 1px solid rgba(201,168,76,0.1); }
+    .test-stars { color: var(--gold); font-size: 0.8rem; margin-bottom: 1.2rem; letter-spacing: 0.2em; }
+    .test-quote { font-family: var(--serif); font-style: italic; font-size: 1rem; color: var(--cream2); line-height: 1.75; margin-bottom: 1.5rem; }
+    .test-author { display: flex; align-items: center; gap: 1rem; }
+    .test-avatar { width: 44px; height: 44px; background: var(--black2); border: 1px solid rgba(201,168,76,0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.7rem; color: var(--gold); letter-spacing: 0.05em; font-weight: 500; }
+    .test-name { font-size: 0.82rem; color: var(--white); font-weight: 500; }
+    .test-role { font-size: 0.72rem; color: rgba(245,240,235,0.45); letter-spacing: 0.08em; }
+
+    /* ─── CTA BANNER ─── */
+    .cta-banner { background: var(--gold); text-align: center; padding: 6rem 2rem; }
+    .cta-banner .section-eyebrow { color: rgba(8,8,8,0.55); }
+    .cta-banner .section-title { color: var(--black); }
+    .cta-banner .section-title em { color: rgba(8,8,8,0.65); }
+    .cta-banner .section-body { color: rgba(8,8,8,0.65); margin: 0 auto 2.5rem; text-align: center; }
+    .btn-dark { display: inline-block; padding: 1rem 2.6rem; background: var(--black); color: var(--gold); font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; text-decoration: none; border: 1px solid var(--black); transition: background 0.25s, transform 0.2s; }
+    .btn-dark:hover { background: #1a1a1a; transform: translateY(-2px); }
+    .btn-outline-dark { display: inline-block; padding: 1rem 2.6rem; background: transparent; color: var(--black); border: 1px solid rgba(8,8,8,0.4); font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 400; text-decoration: none; transition: background 0.25s; margin-left: 1rem; }
+    .btn-outline-dark:hover { background: rgba(8,8,8,0.08); }
+
+    /* ─── FOOTER ─── */
+    footer { background: var(--black); padding: 5rem 2rem 2.5rem; border-top: 1px solid rgba(201,168,76,0.1); }
+    .footer-inner { max-width: 1140px; margin: 0 auto; }
+    .footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 4rem; padding-bottom: 3.5rem; border-bottom: 1px solid rgba(201,168,76,0.1); }
+    .footer-brand .logo { font-family: var(--serif); font-size: 1.3rem; color: var(--gold); text-decoration: none; display: block; margin-bottom: 0.3rem; letter-spacing: 0.15em; }
+    .footer-brand .logo-sub { font-size: 0.62rem; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(201,168,76,0.4); display: block; margin-bottom: 1.2rem; }
+    .footer-brand p { font-size: 0.88rem; color: rgba(245,240,235,0.45); line-height: 1.8; max-width: 280px; }
+    .footer-col h4 { font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 1.4rem; font-weight: 500; }
+    .footer-col a { display: block; font-size: 0.88rem; color: rgba(245,240,235,0.5); text-decoration: none; margin-bottom: 0.7rem; transition: color 0.25s; }
+    .footer-col a:hover { color: var(--cream); }
+    .footer-bottom { display: flex; justify-content: space-between; align-items: center; padding-top: 2rem; }
+    .footer-bottom p { font-size: 0.75rem; color: rgba(245,240,235,0.28); letter-spacing: 0.05em; }
+    .social-links { display: flex; gap: 1.5rem; }
+    .social-links a { font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(245,240,235,0.4); text-decoration: none; transition: color 0.25s; }
+    .social-links a:hover { color: var(--gold); }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 900px) {
+      nav { padding: 1.25rem 1.5rem; }
+      nav.scrolled { padding: 0.9rem 1.5rem; }
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .intro-grid, .book-grid, .podcast-grid, .lead-grid, .doors-grid { grid-template-columns: 1fr; gap: 3rem; }
+      .doors { padding: 3.5rem 1.5rem 4rem; }
+      .door-card { padding: 2rem 1.5rem; }
+      .hero { min-height: 56vh; padding: 7.5rem 1.5rem 3.5rem; }
+      .nav-logo-main { letter-spacing: 0.12em; font-size: 1.02rem; }
+      .nav-logo-sub { letter-spacing: 0.08em; font-size: 0.52rem; }
+      .mobile-menu a { font-size: 1.35rem; text-align: center; padding: 0 1.5rem; }
+      .proof-grid { grid-template-columns: repeat(2, 1fr); }
+      .proof-item:nth-child(2) { border-right: none; }
+      .laws-grid, .age-grid { grid-template-columns: 1fr; }
+      .test-grid { grid-template-columns: 1fr; }
+      .offer-row { grid-template-columns: 1fr; gap: 0.75rem; }
+      .offer-price { text-align: left; }
+      .footer-top { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+      .footer-brand { grid-column: 1 / -1; }
+      .footer-bottom { flex-direction: column; gap: 1rem; text-align: center; }
+      section { padding: 5rem 1.5rem; }
+      .book-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav id="mainNav">
+    <a href="index.html" class="nav-logo">
+      <span class="nav-logo-main">MINUTES LEUNG</span>
+      <span class="nav-logo-sub">Coaching · UNDIVIDED 不二 · Consultancy</span>
+    </a>
+    <div class="nav-links">
+      <a href="#personal">Coaching &amp; UNDIVIDED 不二</a>
+      <a href="#corporate">Corporate &amp; AI</a>
+      <a href="#story">About</a>
+      <a href="https://x.com/minleung523" target="_blank" rel="noopener">X (@minleung523)</a>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="openMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" onclick="closeMenu()">✕</button>
+    <a href="#personal" onclick="closeMenu()">Coaching &amp; UNDIVIDED 不二</a>
+    <a href="#corporate" onclick="closeMenu()">Corporate &amp; AI</a>
+    <a href="#story" onclick="closeMenu()">About</a>
+    <a href="https://x.com/minleung523" target="_blank" rel="noopener" onclick="closeMenu()">X (@minleung523)</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="images/hero.jpg" alt="Minutes Leung" style="width:100%;height:100%;object-fit:cover;object-position:center top;opacity:0.5;" onerror="this.style.display='none'" />
+    </div>
+    <div class="hero-glow"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">@minleung523</p>
+      <h1>Minutes Leung</h1>
+      <p class="hero-sub">Founder and coach with 20+ years in institutional finance. Choose the path that brings you here.</p>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- 2-DOOR HUB -->
+  <section class="doors" id="hub">
+    <div class="container">
+      <div class="doors-header">
+        <p class="section-eyebrow">Two ways to work together</p>
+        <h2 class="section-title">How can I <em>help you?</em></h2>
+      </div>
+      <div class="doors-grid">
+        <article class="door-card" id="personal">
+          <p class="door-label">01 · For individuals</p>
+          <h3 class="door-title">Personal Coaching, Coaching Container &amp; UNDIVIDED 不二</h3>
+          <p class="door-body">Personal coaching, a guided coaching container, and the UNDIVIDED 不二 practice for individuals who want to bring their work and inner life together.</p>
+          <div class="door-links">
+            <a href="coaching.html">Explore the Coaching Container</a>
+            <a href="https://minutesleung.substack.com" target="_blank" rel="noopener">Read UNDIVIDED 不二 on Substack</a>
+            <a href="shop.html">Shop Digital Offers</a>
+            <a href="bundle.html">UNDIVIDED Foundations — $197</a>
+            <a href="magic-money.html">Money Magic Decoded — $397</a>
+            <a href="course.html">Automate Your Empire — $997</a>
+            <a href="manifesto.html">Explore UNDIVIDED 不二</a>
+            <a href="division-index.html">Take the Free Division Index</a>
+          </div>
+          <a href="mailto:info@minutesleung.com" class="btn-primary">Email info@minutesleung.com</a>
+        </article>
+        <article class="door-card" id="corporate">
+          <p class="door-label">02 · For organisations</p>
+          <h3 class="door-title">Corporate &amp; AI Strategy Consultancy</h3>
+          <p class="door-sub">Ra Arc Capital / Ventural8</p>
+          <p class="door-body">Corporate strategy, AI adoption and automation consultancy, and executive workshops and keynotes for leadership teams and organisations.</p>
+          <div class="door-links">
+            <a href="consulting.html">Explore Corporate Consultancy</a>
+            <a href="speaking.html">Keynotes &amp; Speaking</a>
+          </div>
+          <a href="mailto:info@raarccapital.com?subject=Corporate%20%26%20AI%20Strategy%20Consultancy" class="btn-primary">Contact info@raarccapital.com</a>
+          <p class="door-note">Services are limited to business consultancy.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-inner" id="tickerInner">
+      <span>You Were Told To Choose</span><span class="ticker-dot">✦</span>
+      <span>You Don't Have To</span><span class="ticker-dot">✦</span>
+      <span>The Integration Age</span><span class="ticker-dot">✦</span>
+      <span>Finance · Consciousness · AI</span><span class="ticker-dot">✦</span>
+      <span>End The Split</span><span class="ticker-dot">✦</span>
+      <span>The Division Tax Ends Here</span><span class="ticker-dot">✦</span>
+      <span>The Wholeness Advantage</span><span class="ticker-dot">✦</span>
+      <span>Built From A Whole Self</span><span class="ticker-dot">✦</span>
+      <span>You Were Told To Choose</span><span class="ticker-dot">✦</span>
+      <span>You Don't Have To</span><span class="ticker-dot">✦</span>
+      <span>The Integration Age</span><span class="ticker-dot">✦</span>
+      <span>Finance · Consciousness · AI</span><span class="ticker-dot">✦</span>
+      <span>End The Split</span><span class="ticker-dot">✦</span>
+      <span>The Division Tax Ends Here</span><span class="ticker-dot">✦</span>
+      <span>The Wholeness Advantage</span><span class="ticker-dot">✦</span>
+      <span>Built From A Whole Self</span><span class="ticker-dot">✦</span>
+    </div>
+  </div>
+
+  <!-- INTRO / STORY -->
+  <section class="intro" id="story">
+    <div class="container">
+      <div class="intro-grid">
+        <img src="images/about-portrait.jpg" alt="Minutes Leung" style="width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center top;" onerror="this.outerHTML='<div style=\'aspect-ratio:3/4;background:var(--black3);border:2px dashed rgba(201,168,76,0.25);display:flex;align-items:center;justify-content:center\'><p style=\'font-size:0.68rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(201,168,76,0.4)\'>Upload about-portrait.jpg</p></div>'" />
+        <div class="intro-copy">
+          <p class="section-eyebrow">The Story</p>
+          <h2 class="section-title">I was told<br>to <em>pick a side.</em><br>I refused.</h2>
+          <div class="signature-line"></div>
+          <p class="intro-quote">"You cannot build a whole future from a divided self."</p>
+          <p class="section-body" style="margin-bottom:1.4rem">Two and a half years ago, I lost almost everything I had built. My marriage. My closest friendships. My career. My savings. In a single season, the entire architecture of my life came down.</p>
+          <p class="section-body" style="margin-bottom:1.4rem">And here is what I could not explain to the people who loved me: I wasn't losing it because I had failed. I was losing it because I had finally stopped pretending. For years I ran two selves — the competent operator the corporate world rewarded, and the awakening woman beneath her who no longer fit its polarity. The day I let the whole of me into every room, the life built to hold only half of me could not survive it.</p>
+          <p class="section-body" style="margin-bottom:2.4rem">I don't call that loss anymore. I call it the price of becoming someone I could finally live inside. UNDIVIDED is what I built from the other side of it — and I don't only teach it, I build it: a company and a body of work designed in full alignment with my consciousness, from how I hire to how I hold integrity when no one is watching. The strategy and the soul, the capital and the consciousness — one act, not two.</p>
+          <div class="credentials">
+            <span class="cred-pill">Two Decades in Institutional Finance</span>
+            <span class="cred-pill">Antler-Backed AI Founder</span>
+            <span class="cred-pill">A Decade of Energetic Practice</span>
+            <span class="cred-pill">Author · The Sovereign Founder</span>
+            <span class="cred-pill">Founder of Integration</span>
+          </div>
+          <a href="manifesto.html" class="btn-primary">Read the Manifesto</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROOF NUMBERS -->
+  <section class="proof">
+    <div class="container">
+      <div class="proof-grid">
+        <div class="proof-item">
+          <div class="proof-num">20+</div>
+          <div class="proof-label">Years in Institutional Finance</div>
+        </div>
+        <div class="proof-item">
+          <div class="proof-num">10+</div>
+          <div class="proof-label">Years of Energetic Practice</div>
+        </div>
+        <div class="proof-item">
+          <div class="proof-num">4</div>
+          <div class="proof-label">Laws of the UNDIVIDED Doctrine</div>
+        </div>
+        <div class="proof-item">
+          <div class="proof-num">1</div>
+          <div class="proof-label">Life's Work: End the Split</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE DOCTRINE — 4 LAWS -->
+  <section class="doctrine" id="doctrine">
+    <div class="container">
+      <div class="doctrine-header">
+        <p class="section-eyebrow">The UNDIVIDED Doctrine</p>
+        <h2 class="section-title">Four laws.<br><em>One life's work.</em></h2>
+        <p class="section-body">A philosophy is not a slogan. It is a small set of claims about reality from which everything else can be derived. These are the four laws of UNDIVIDED — the architecture behind every offer, every talk, and every transmission.</p>
+      </div>
+      <div class="laws-grid">
+        <div class="law-card">
+          <span class="law-num">The First Law</span>
+          <h3 class="law-title">The Law of Wholeness</h3>
+          <p class="law-sub">The Root of Everything</p>
+          <p class="law-quote">"You cannot build a whole future from a divided self."</p>
+          <p class="law-body">Whatever is unintegrated in the builder shows up as a defect in the built. The suppressed half does not disappear — it reappears in the culture, the burnout, the blow-up, the empty win. This is the law from which the entire UNDIVIDED body of work descends.</p>
+        </div>
+        <div class="law-card">
+          <span class="law-num">The Second Law</span>
+          <h3 class="law-title">The Division Tax</h3>
+          <p class="law-sub">The Hidden Cost of Choosing</p>
+          <p class="law-quote">"Every part of yourself you suppress is paid for somewhere else — in your health, your relationships, your judgment, or your returns."</p>
+          <p class="law-body">Division is not free. It is a tax, silently levied, compounding. Most high-performers are paying it and have no line item for it. Naming the tax is often the entire intervention.</p>
+        </div>
+        <div class="law-card">
+          <span class="law-num">The Third Law</span>
+          <h3 class="law-title">The Wholeness Advantage</h3>
+          <p class="law-sub">Integration as Competitive Edge</p>
+          <p class="law-quote">"Integration is not a moral luxury. It is a competitive advantage — and in the age of machines, the last one."</p>
+          <p class="law-body">Wholeness is not being sold as virtue. It is being sold as edge. Machines optimize everything else. What remains scarce is judgment, wisdom, and the capacity to act from a whole self. That single reframe is what makes this fundable, teachable, and boardroom-safe.</p>
+        </div>
+        <div class="law-card">
+          <span class="law-num">The Fourth Law</span>
+          <h3 class="law-title">Become First</h3>
+          <p class="law-sub">The Law of Sequence</p>
+          <p class="law-quote">"What you build will never outgrow who you have become."</p>
+          <p class="law-body">Inner before outer. This is the law that governs sequence — the reminder that no system, strategy, or AI architecture will outpace the inner work of the person building it. Not the roof of the doctrine, but a load-bearing wall.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE INTEGRATION AGE -->
+  <section class="integration-age">
+    <div class="container">
+      <div class="age-header">
+        <p class="section-eyebrow">Why Now</p>
+        <h2 class="section-title">The Integration Age<br><em>has already begun.</em></h2>
+        <p class="section-body">This transformation would have been a private, spiritual concern in 1990. In the age of AI, it becomes a civilizational one. Three forces are converging — and together, they make integration the only remaining source of durable advantage.</p>
+      </div>
+      <div class="age-grid">
+        <div class="age-card">
+          <span class="age-icon">⚡</span>
+          <h3 class="age-title">Machines Now Do the Optimizing</h3>
+          <p class="age-sub">The Optimization Era Is Over</p>
+          <p class="age-body">Every advantage built on efficiency, analysis, speed, and execution is being commoditized. What is left that is scarce? Judgment. Meaning. Wisdom. Wholeness. The parts of a human that cannot be split off and automated. The divided human is obsolete. The whole human is the only durable asset.</p>
+        </div>
+        <div class="age-card">
+          <span class="age-icon">🌍</span>
+          <h3 class="age-title">Power Is Outrunning Wisdom</h3>
+          <p class="age-sub">The Defining Risk of This Century</p>
+          <p class="age-body">We are handing unprecedented capability to leaders who have amputated their inner lives. A divided human with god-like tools is the defining risk of this century — and no one is naming it in language that founders, investors, and governments can actually hear. Until now.</p>
+        </div>
+        <div class="age-card">
+          <span class="age-icon">💎</span>
+          <h3 class="age-title">The Split Is Now Economically Irrational</h3>
+          <p class="age-sub">The Wholeness Advantage Is Real</p>
+          <p class="age-body">For a hundred years, dividing yourself was the winning move — specialize, professionalize, suppress. That era is over. The optimization age made us efficient and divided. The next age belongs to those who are whole — and the window to become one of them is open right now.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFER LADDER -->
+  <section class="offers" id="offers">
+    <div class="container">
+      <div class="offers-header">
+        <p class="section-eyebrow">The UNDIVIDED Ecosystem</p>
+        <h2 class="section-title">From free diagnostic<br>to <em>full integration</em></h2>
+        <p class="section-body">Every entry point is designed. From a free Division Index to a 12-week private container — there is a path for wherever you are in the return to wholeness.</p>
+      </div>
+      <div class="offer-ladder">
+        <a href="division-index.html" class="offer-row">
+          <div>
+            <p class="offer-tier">Free → Begin Here</p>
+            <p class="offer-name">The Division Index</p>
+          </div>
+          <p class="offer-desc">A free diagnostic and activation audio to find where the split is costing you. Name the tax. Begin the return to wholeness. The entry point to the entire UNDIVIDED ecosystem.</p>
+          <div class="offer-price">Free<span>Diagnostic + Audio</span></div>
+        </a>
+        <a href="bundle.html" class="offer-row">
+          <div>
+            <p class="offer-tier">Foundations · $197</p>
+            <p class="offer-name">UNDIVIDED Foundations</p>
+          </div>
+          <p class="offer-desc">The complete integration starter kit. 30 AI power prompts, activation audios, light language transmissions, and business clarity meditations — built to integrate the strategic and the energetic in your daily practice.</p>
+          <div class="offer-price">$197<span>Digital Product</span></div>
+        </a>
+        <a href="group.html" class="offer-row">
+          <div>
+            <p class="offer-tier">Foundations · Live · $555</p>
+            <p class="offer-name">The Undivided 7</p>
+          </div>
+          <p class="offer-desc">7 days. One voice transmission every morning, direct to your Telegram. The opening chapter of the integration journey — live with Minutes, then archived forever. The split begins to end here.</p>
+          <div class="offer-price">$555<span>Group · Live + Evergreen</span></div>
+        </a>
+        <a href="coaching.html" class="offer-row offer-featured">
+          <div>
+            <p class="offer-tier">Practitioner · $7,500</p>
+            <p class="offer-name">The Undivided Circle</p>
+          </div>
+          <p class="offer-desc">A 12-week Practitioner cohort. Work all five moves of the Integration Method on your own life and business, with daily Telegram transmissions from Minutes and founder-to-founder accountability. Application required.</p>
+          <div class="offer-price">$7,500<span>Practitioner Cohort · 12 Weeks</span></div>
+        </a>
+        <a href="program.html" class="offer-row">
+          <div>
+            <p class="offer-tier">High-Touch · $12k–$25k</p>
+            <p class="offer-name">The Integration Intensive</p>
+          </div>
+          <p class="offer-desc">Private, high-touch integration — your inner and outer architecture built with you over an intensive engagement. Async, no live calls, application only.</p>
+          <div class="offer-price">$12k–$25k<span>Application Only</span></div>
+        </a>
+        <a href="consulting.html" class="offer-row">
+          <div>
+            <p class="offer-tier">Corporate · Advisory</p>
+            <p class="offer-name">UNDIVIDED Advisory</p>
+          </div>
+          <p class="offer-desc">Corporate consulting and keynote speaking for organisations ready to lead from wholeness. Integration for boards, executive teams, and conferences. The Integration Age, brought into the room.</p>
+          <div class="offer-price">Bespoke<span>Quotation · Scope-Based</span></div>
+        </a>
+      </div>
+      <div style="text-align:center; margin-top:3rem">
+        <a href="shop.html" class="btn-primary">See Full Offer Details →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOK -->
+  <section class="book-section" id="book">
+    <div class="container">
+      <div class="book-grid">
+        <img src="images/book-cover.jpg" alt="The Sovereign Founder by Minutes Leung" style="width:100%;aspect-ratio:6/9;object-fit:cover;box-shadow:16px 16px 60px rgba(0,0,0,0.7);" onerror="this.outerHTML='<div style=\'aspect-ratio:6/9;background:var(--black2);border:2px dashed rgba(201,168,76,0.25);display:flex;align-items:center;justify-content:center\'><p style=\'font-size:0.68rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(201,168,76,0.4);text-align:center;padding:1rem\'>Upload book-cover.jpg</p></div>'" />
+        <div class="book-info">
+          <span class="origin-badge">The Origin Document · UNDIVIDED</span>
+          <p class="section-eyebrow">The Book</p>
+          <h2 class="section-title">The Sovereign<br><em>Founder</em></h2>
+          <p class="book-subtitle">Money Magic and AI for Burned-Out Builders Ready to Wake Up</p>
+          <div class="signature-line"></div>
+          <p class="section-body" style="margin-bottom:1.4rem">This is where UNDIVIDED began. Written before the doctrine had a name — but carrying every law within it. The Sovereign Founder is the origin document: the first transmission of the idea that you were not built to choose, and that building from a divided self was always the wrong game.</p>
+          <div class="book-pull-quote">
+            <p>"Sovereign wealth isn't built by doing more. It's built by becoming the person money flows to — and that person is whole."</p>
+          </div>
+          <p class="section-body" style="margin-bottom:2.4rem">Spanning money psychology, AI automation, and energetic architecture — this is the book that bridges what no one else has dared to connect. Read it as the philosophical foundation. Then step into the ecosystem when you're ready to build.</p>
+          <a href="https://www.amazon.com/Sovereign-Founder-Money-Burned-Out-Builders/dp/B0H1GH25B6/ref=sr_1_1?crid=3SOB77LV1MH6B&dib=eyJ2IjoiMSJ9.ZzWtqA7vBMqYBwls_Q2Vzg.2VjmkI1cdQ-lFTFXmJwImvGD7L-JeygRFtLR9Kjjz5k&dib_tag=se&keywords=the+sovereign+founder+minutes+leung&qid=1782439933&sprefix=the+sovereign+founder+minutes+leu%2Caps%2C343&sr=8-1" class="btn-primary" target="_blank" rel="noopener">Get the Book on Amazon →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PODCAST -->
+  <section class="podcast-section" id="podcast">
+    <div class="container">
+      <div class="podcast-grid">
+        <div>
+          <p class="section-eyebrow">The Podcast</p>
+          <h2 class="section-title">The Conscious<br><em>Builders</em></h2>
+          <div class="signature-line"></div>
+          <p class="section-body" style="margin-bottom:1.4rem">Real conversations at the intersection of business, consciousness, and technology. The podcast where UNDIVIDED thinking meets the reality of building — without choosing between the two.</p>
+          <p class="section-body" style="margin-bottom:2.4rem">Hosted by Minutes Leung. Available on Spotify.</p>
+          <a href="https://open.spotify.com/show/5HjaSD6w9AI2nLfwkGlNZE" target="_blank" rel="noopener" class="btn-primary">Listen on Spotify</a>
+        </div>
+        <div class="podcast-embed">
+          <iframe src="https://open.spotify.com/embed/show/5HjaSD6w9AI2nLfwkGlNZE?utm_source=generator&theme=0" width="100%" height="352" frameBorder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEAD MAGNET — THE DIVISION INDEX -->
+  <section class="lead-magnet" id="free">
+    <div class="container">
+      <div class="lead-grid">
+        <div>
+          <p class="section-eyebrow">Free — Begin Here</p>
+          <h2 class="section-title">The Division<br><em>Index</em></h2>
+          <p class="section-body" style="margin-bottom:1.4rem">A two-minute assessment that measures how divided you are across five domains of your life — and reveals your Integration Score. The proprietary instrument at the entry point of the entire UNDIVIDED ecosystem.</p>
+          <ul class="lm-list">
+            <li>20 statements across 5 domains — Self, Work, Wealth, Power, Legacy</li>
+            <li>Your Integration Score out of 100 — instantly</li>
+            <li>Your archetype and your dominant fault line</li>
+            <li>A five-part return sequence to begin the integration</li>
+            <li>The first move of the Integration Method — naming the split</li>
+          </ul>
+          <a href="division-index.html" class="btn-primary" style="text-align:center;">Find Your Integration Score →</a>
+          <p class="form-note">Two minutes. One number. No spam — your wholeness is safe with me.</p>
+        </div>
+        <img src="images/lead-magnet-mockup.jpg" alt="The Division Index" style="width:100%;aspect-ratio:3/4;object-fit:cover;" onerror="this.outerHTML='<div style=\'aspect-ratio:3/4;background:var(--black2);border:2px dashed rgba(201,168,76,0.25);display:flex;align-items:center;justify-content:center\'><p style=\'font-size:0.68rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(201,168,76,0.4)\'>Upload lead-magnet-mockup.jpg</p></div>'" />
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="test-header">
+        <p class="section-eyebrow">From the Community</p>
+        <h2 class="section-title">What it feels like to stop <em>choosing</em></h2>
+      </div>
+      <div class="test-grid">
+        <div class="test-card">
+          <div class="test-stars">★ ★ ★ ★ ★</div>
+          <p class="test-quote">"I came in as a burned-out founder and left with a fully integrated business and a completely different relationship to money. Minutes doesn't just teach — she transmits something. The split I'd been living with for years finally had a name."</p>
+          <div class="test-author">
+            <div class="test-avatar">JL</div>
+            <div>
+              <p class="test-name">James L.</p>
+              <p class="test-role">CEO, F&B Group</p>
+            </div>
+          </div>
+        </div>
+        <div class="test-card">
+          <div class="test-stars">★ ★ ★ ★ ★</div>
+          <p class="test-quote">"The combination of AI strategy and integration work is unlike anything I've experienced. I stopped performing one half of myself and built from the whole. The results — financially and internally — were immediate."</p>
+          <div class="test-author">
+            <div class="test-avatar">SR</div>
+            <div>
+              <p class="test-name">Sofia R.</p>
+              <p class="test-role">Director, Private Wealth Management</p>
+            </div>
+          </div>
+        </div>
+        <div class="test-card">
+          <div class="test-stars">★ ★ ★ ★ ★</div>
+          <p class="test-quote">"I was sceptical. Now I understand — this is the only framework I've found that speaks fluently to both the boardroom and the inner work. The concept of the Division Tax alone changed how I run my team."</p>
+          <div class="test-author">
+            <div class="test-avatar">DK</div>
+            <div>
+              <p class="test-name">David K.</p>
+              <p class="test-role">Co-Founder, SaaS Startup</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container">
+      <p class="section-eyebrow">The Split Ends Here</p>
+      <h2 class="section-title">You were built for <em>both.</em></h2>
+      <p class="section-body">Whether you begin with the free Division Index or apply directly to The Undivided Circle — the path leads to the same place: a life and business built from a whole self, not a divided one.</p>
+      <a href="coaching.html" class="btn-dark">Apply to The Undivided Circle</a>
+      <a href="division-index.html" class="btn-outline-dark">Get the Division Index — Free →</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">UNDIVIDED</a>
+          <span class="logo-sub">by Minutes Leung</span>
+          <p>Former finance executive. Antler-backed AI founder. Author. Breathwork coach. Building the movement for those who refuse the false binary — at the intersection of consciousness, finance, and technology.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="manifesto.html">The Manifesto</a>
+          <a href="integration.html">Integration</a>
+          <a href="division-index.html">Division Index — Free</a>
+          <a href="speaking.html">Speaking</a>
+          <a href="book.html">The Book</a>
+        </div>
+        <div class="footer-col">
+          <h4>Work Together</h4>
+          <a href="coaching.html">The Undivided Circle</a>
+          <a href="group.html">The Undivided 7</a>
+          <a href="inner-capital.html">Inner Capital</a>
+          <a href="consulting.html">UNDIVIDED Advisory</a>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <a href="https://linkedin.com/in/minutesleung" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://instagram.com/minutesleung" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://open.spotify.com/show/5HjaSD6w9AI2nLfwkGlNZE" target="_blank" rel="noopener">Podcast</a>
+          <a href="mailto:info@minutesleung.com">info@minutesleung.com</a>
+          <a href="mailto:info@raarccapital.com">info@raarccapital.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Minutes Leung · UNDIVIDED. All rights reserved.</p>
+        <div class="social-links">
+          <a href="https://linkedin.com/in/minutesleung" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://instagram.com/minutesleung" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://open.spotify.com/show/5HjaSD6w9AI2nLfwkGlNZE" target="_blank" rel="noopener">Spotify</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <style>
+    .popup-overlay { display: none; position: fixed; inset: 0; z-index: 9999; background: rgba(8,8,8,0.88); backdrop-filter: blur(8px); align-items: center; justify-content: center; padding: 1.5rem; }
+    .popup-card { background: #0d0d0d; border: 1px solid rgba(201,168,76,0.3); max-width: 480px; width: 100%; padding: 3rem 2.5rem; position: relative; text-align: center; animation: popupIn 0.35s cubic-bezier(0.25,0.46,0.45,0.94) both; box-shadow: 0 0 60px rgba(201,168,76,0.08), 0 0 120px rgba(26,154,154,0.06); }
+    @keyframes popupIn { from { opacity: 0; transform: scale(0.94) translateY(12px); } to { opacity: 1; transform: scale(1) translateY(0); } }
+    .popup-close-btn { position: absolute; top: 1.2rem; right: 1.4rem; background: none; border: none; color: rgba(245,240,235,0.3); font-size: 1.4rem; cursor: pointer; line-height: 1; transition: color 0.2s; }
+    .popup-close-btn:hover { color: var(--gold); }
+    .popup-glyph { font-size: 2.4rem; margin-bottom: 1.5rem; display: block; }
+    .popup-headline { font-family: 'Playfair Display', Georgia, serif; font-size: 1.9rem; font-weight: 400; color: #F5F0EB; line-height: 1.2; margin-bottom: 1rem; }
+    .popup-body { font-size: 0.92rem; color: rgba(245,240,235,0.6); line-height: 1.75; margin-bottom: 1.8rem; }
+    .popup-body strong { color: #C9A84C; font-weight: 500; }
+    .popup-backup { display: block; font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: #1A9A9A; text-decoration: none; border: 1px solid rgba(26,154,154,0.35); padding: 0.8rem 1.5rem; margin-bottom: 1rem; transition: border-color 0.2s, color 0.2s; }
+    .popup-backup:hover { border-color: #1A9A9A; color: #fff; }
+    .popup-dismiss { background: none; border: none; color: rgba(245,240,235,0.35); font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; transition: color 0.2s; margin-top: 0.25rem; }
+    .popup-dismiss:hover { color: rgba(245,240,235,0.7); }
+    .popup-rule { width: 40px; height: 1px; background: rgba(201,168,76,0.25); margin: 0 auto 1.8rem; }
+  </style>
+
+  <div id="emailPopup" class="popup-overlay" onclick="if(event.target===this)closeEmailPopup()">
+    <div class="popup-card">
+      <button class="popup-close-btn" onclick="closeEmailPopup()" aria-label="Close">×</button>
+      <span class="popup-glyph">✦</span>
+      <h3 class="popup-headline">Your Division Index<br>is on its way.</h3>
+      <div class="popup-rule"></div>
+      <p class="popup-body">We've sent it to <strong id="popupEmailAddr">your inbox</strong>.<br>It usually arrives within 1–2 minutes.<br>Check your spam folder if you don't see it.</p>
+      <a href="https://minutesleung.com/course-assets/ai-toolkit.pdf" class="popup-backup" target="_blank" rel="noopener">📄 &nbsp;Download directly (backup)</a>
+      <br>
+      <button class="popup-dismiss" onclick="closeEmailPopup()">Close</button>
+    </div>
+  </div>
+
+  <script>
+    const nav = document.getElementById('mainNav');
+    window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 60); });
+    function openMenu() { document.getElementById('mobileMenu').classList.add('open'); document.body.style.overflow = 'hidden'; }
+    function closeMenu() { document.getElementById('mobileMenu').classList.remove('open'); document.body.style.overflow = ''; }
+    const N8N_WEBHOOK_URL = 'https://raarccapital.app.n8n.cloud/webhook/lead-magnet-signup';
+    async function handleLMSubmit(e) {
+      e.preventDefault();
+      const form = e.target;
+      const btn = form.querySelector('button[type="submit"]');
+      const firstName = form.querySelector('[name="firstName"]')?.value?.trim() || '';
+      const email = form.querySelector('[name="email"]')?.value?.trim() || '';
+      if (!email) return;
+      const originalText = btn.textContent;
+      btn.textContent = 'Sending…'; btn.disabled = true; btn.style.opacity = '0.7';
+      showEmailPopup(email);
+      btn.textContent = '✓ Sent!'; btn.style.background = 'var(--teal)'; btn.style.opacity = '1';
+      form.reset();
+      fetch(N8N_WEBHOOK_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ firstName, email }) }).catch(err => console.error('Webhook error:', err));
+    }
+    function showEmailPopup(email) { const el = document.getElementById('emailPopup'); const emailEl = document.getElementById('popupEmailAddr'); if (emailEl) emailEl.textContent = email; if (el) { el.style.display = 'flex'; document.body.style.overflow = 'hidden'; } }
+    function closeEmailPopup() { const el = document.getElementById('emailPopup'); if (el) { el.style.display = 'none'; document.body.style.overflow = ''; } }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeEmailPopup(); });
+    document.querySelectorAll('a[href^="#"]').forEach(a => { a.addEventListener('click', e => { const target = document.querySelector(a.getAttribute('href')); if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); } }); });
+  </script>
+</body>
+</html>
