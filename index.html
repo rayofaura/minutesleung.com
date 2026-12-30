@@ -220,9 +220,148 @@
     .footer-col a:hover { color: var(--cream); }
     .footer-bottom { display: flex; justify-content: space-between; align-items: center; padding-top: 2rem; }
     .footer-bottom p { font-size: 0.75rem; color: rgba(245,240,235,0.28); letter-spacing: 0.05em; }
+    .footer-scope { font-size: 0.72rem; color: rgba(245,240,235,0.4); letter-spacing: 0.02em; padding-top: 1.2rem; text-align: center; }
     .social-links { display: flex; gap: 1.5rem; }
     .social-links a { font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(245,240,235,0.4); text-decoration: none; transition: color 0.25s; }
     .social-links a:hover { color: var(--gold); }
+
+    /* ─── UI/UX POLISH (P0 / P1) ─── */
+    :root {
+      --nav-h: 72px;
+      --text-muted: rgba(245,240,235,.84);
+      --text-soft: rgba(245,240,235,.76);
+    }
+    nav { height:var(--nav-h); padding:0 4rem; background:rgba(8,8,8,.96); }
+    nav.scrolled { padding:0 4rem; }
+    .nav-logo { min-height:44px; justify-content:center; gap:4px; }
+    .nav-logo-sub { font-size:.75rem; line-height:1.3; letter-spacing:.08em; color:rgba(245,240,235,.8); }
+    .nav-links { gap:1.5rem; }
+    .nav-links a { display:inline-flex; align-items:center; min-height:44px; font-size:.8125rem; letter-spacing:.06em; }
+    #hub, #personal, #corporate, #story, section[id] { scroll-margin-top:calc(var(--nav-h) + 16px); }
+
+    section.hero { min-height:0; padding:calc(var(--nav-h) + 44px) 2rem 40px; }
+    .hero-content { width:100%; max-width:1140px; padding:0; }
+    .hero-eyebrow { font-size:.75rem; letter-spacing:.16em; line-height:1.4; margin-bottom:8px; }
+    .hero h1 { font-size:3.5rem; line-height:1.1; margin-bottom:10px; color:var(--cream); }
+    .hero-sub { font-size:1.125rem; font-weight:400; line-height:1.5; color:var(--cream); max-width:900px; }
+    .hero-glow { background:radial-gradient(ellipse 60% 70% at 50% 40%,rgba(201,168,76,.12),transparent 70%); }
+    .hero-overlay { background:linear-gradient(to bottom,rgba(8,8,8,.72),rgba(8,8,8,.62) 50%,#080808 100%); }
+
+    section.doors { padding:0 2rem 4rem; }
+    .sr-only { position:absolute !important; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+    .doors-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+    .door-card { min-width:0; min-height:0; padding:32px 32px 24px; background:var(--black2); border:1px solid rgba(201,168,76,.45); border-top:2px solid var(--gold); }
+    .door-card:hover { border-color:var(--gold); }
+    .door-label { font-size:.75rem; line-height:1.4; letter-spacing:.12em; margin-bottom:8px; }
+    .door-title { font-size:1.75rem; font-weight:500; line-height:1.2; margin-bottom:4px; color:var(--cream); text-wrap:balance; }
+    .door-sub { font-size:.9375rem; font-weight:500; line-height:1.4; letter-spacing:.02em; text-transform:none; color:var(--gold); margin-bottom:12px; }
+    .door-body { font-size:1rem; font-weight:400; line-height:1.5; color:var(--text-muted); margin-bottom:20px; }
+    .door-card .btn-primary { display:flex; align-items:center; justify-content:center; width:100%; min-height:52px; margin:0; padding:12px 16px; background:var(--gold); color:var(--black); border:1px solid var(--gold); font-size:.9375rem; font-weight:600; line-height:1.35; letter-spacing:0; text-transform:none; text-align:center; overflow-wrap:anywhere; }
+    .door-card .btn-primary:hover { background:var(--gold2); transform:none; }
+    .door-links { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 16px; margin:12px 0 0; align-content:start; }
+    .door-links a { display:flex; align-items:center; justify-content:flex-start; min-height:44px; padding:8px 0; border-bottom:1px solid rgba(201,168,76,.18); color:var(--cream); font-size:.875rem; font-weight:400; line-height:1.35; }
+    .door-links a:hover { color:var(--gold2); }
+    .door-note { font-size:.8125rem; font-weight:400; line-height:1.5; letter-spacing:0; color:var(--text-soft); text-align:center; margin-top:16px; }
+    .title-break { display:none; }
+
+    .doors-resources { margin-top:16px; border:1px solid rgba(201,168,76,.3); }
+    .doors-resources summary { min-height:48px; padding:12px 16px; cursor:pointer; color:var(--cream); font-size:.9375rem; line-height:1.5; }
+    .doors-resources summary:focus-visible { outline:2px solid var(--gold2); outline-offset:-2px; }
+    .doors-resource-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 24px; padding:0 16px 12px; }
+    .doors-resource-list a { display:flex; align-items:center; min-height:44px; padding:8px 0; color:var(--cream); font-size:.875rem; text-decoration:underline; text-underline-offset:4px; text-decoration-color:rgba(201,168,76,.6); }
+
+    .law-num { color:var(--gold); font-size:.75rem; }
+    .offer-price span { color:var(--gold); font-size:.75rem; }
+    .age-sub, .origin-badge { color:var(--gold); }
+    .form-note, .test-role, .law-body, .offer-desc, .book-subtitle, .proof-label { color:var(--text-soft); }
+    .form-field { font-size:1rem; }
+    .form-field::placeholder { color:var(--text-soft); }
+    .cta-banner .section-eyebrow, .cta-banner .section-title em, .cta-banner .section-body { color:var(--black); }
+    footer .footer-brand .logo { display:inline-flex; align-items:center; min-height:44px; }
+    .footer-brand .logo-sub { font-size:.75rem; color:var(--gold); letter-spacing:.12em; }
+    .footer-brand p { color:var(--text-soft); max-width:360px; }
+    .footer-col a { display:flex; align-items:center; flex-wrap:wrap; min-height:44px; margin-bottom:0; padding:6px 0; color:rgba(245,240,235,.84); font-size:.875rem; line-height:1.4; overflow-wrap:anywhere; }
+    .footer-col a:hover { color:var(--gold2); }
+    .footer-role { display:block; width:100%; color:var(--gold); font-size:.75rem; }
+    .footer-bottom { gap:16px; }
+    .footer-bottom p { color:var(--text-soft); }
+    .social-links { gap:16px; flex-wrap:wrap; }
+    .social-links a { display:inline-flex; align-items:center; justify-content:center; min-width:44px; min-height:44px; color:var(--text-soft); font-size:.8125rem; }
+    .scope-note { margin-top:24px; padding-top:24px; border-top:1px solid rgba(201,168,76,.18); color:var(--text-soft); font-size:.8125rem; line-height:1.6; }
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline:2px solid var(--gold2); outline-offset:3px; }
+    .cta-banner :focus-visible, .ticker:focus-visible { outline-color:var(--black); }
+    [tabindex="-1"]:focus { outline:none; }
+
+    .mobile-menu { z-index:101; padding:88px 16px 24px; }
+    .mobile-menu a { display:flex; align-items:center; justify-content:center; min-height:48px; width:100%; }
+    .mobile-close { top:10px; right:12px; display:flex; align-items:center; justify-content:center; width:44px; height:44px; }
+    .popup-close-btn { width:44px; height:44px; color:var(--cream); }
+    .popup-dismiss { min-height:44px; color:var(--text-soft); }
+
+    @media(min-width:601px) {
+      .cta-actions { display:flex; justify-content:center; flex-wrap:wrap; gap:12px; }
+      .cta-actions .btn-outline-dark { margin-left:0; }
+    }
+    @media(min-width:901px) {
+      .doors-grid { row-gap:0; align-items:stretch; }
+      .door-card { display:grid; grid-template-rows:subgrid; grid-row:span 5; row-gap:0; }
+      .title-break { display:inline; }
+    }
+    @media(min-width:901px) and (max-width:1100px) {
+      nav, nav.scrolled { padding:0 2rem; }
+      .nav-links { gap:1rem; }
+    }
+    @media(max-width:900px) {
+      :root { --nav-h:64px; }
+      nav, nav.scrolled { padding:0 16px; }
+      .nav-logo-sub { font-size:.75rem; letter-spacing:0; }
+      .hamburger { display:flex; width:44px; height:44px; padding:0; border:0; background:transparent; align-items:center; justify-content:center; flex:none; }
+      section.hero { padding:calc(var(--nav-h) + 20px) 16px 20px; }
+      .hero-eyebrow { display:none; }
+      .hero h1 { font-size:2.25rem; line-height:1.1; margin-bottom:8px; }
+      .hero-sub { font-size:.9375rem; line-height:1.45; }
+      section.doors { padding:0 16px 48px; }
+      .doors-grid { grid-template-columns:minmax(0,1fr); gap:12px; }
+      .door-card { padding:16px 16px 8px; }
+      .door-label { line-height:1.2; margin-bottom:4px; }
+      .door-title { font-size:1.375rem; }
+      .door-heading .door-sub { font-size:.8125rem; line-height:1.3; margin-bottom:6px; }
+      .door-body { font-size:.875rem; line-height:1.4; margin-bottom:12px; }
+      .door-card .btn-primary { min-height:48px; padding:10px 8px; font-size:.875rem; }
+      .door-links { gap:0 12px; margin-top:4px; }
+      .door-links a { font-size:.8125rem; padding:6px 0; border-bottom:0; }
+      .door-note { margin-top:12px; }
+      .doors-resource-list { grid-template-columns:minmax(0,1fr); }
+    }
+    @media (max-width:600px) {
+      .cta-banner { padding:64px 16px; }
+      .cta-banner .section-title { font-size:2.25rem; }
+      .cta-actions { display:flex; flex-direction:column; gap:12px; }
+      .cta-actions a { width:100%; margin:0; padding:14px 16px; letter-spacing:.06em; text-align:center; min-height:48px; }
+      section:not(.hero):not(.doors):not(.cta-banner) { padding:64px 16px; }
+      .doctrine-header,.age-header,.offers-header { margin-bottom:40px; }
+      .intro-grid,.book-grid,.podcast-grid,.lead-grid { min-width:0; gap:32px; }
+      img { max-width:100%; }
+      .law-card,.age-card,.offer-row,.test-card,.proof-item { padding:32px 20px; }
+      footer { padding:48px 16px 24px; }
+      .footer-top { grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px 16px; padding-bottom:32px; }
+      .footer-connect { grid-column:1 / -1; }
+    }
+    @media(max-width:375px) {
+      section.hero { padding:calc(var(--nav-h) + 12px) 16px 12px; }
+      .hero-sub { font-size:.875rem; line-height:1.4; }
+      section.doors { padding:0 16px 32px; }
+      .doors-grid { gap:8px; }
+      .door-card { padding:12px 16px 6px; }
+      .door-body { margin-bottom:8px; }
+    }
+    @media(max-width:360px) {
+      .nav-logo-sub { display:none; }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      html { scroll-behavior:auto; }
+      *, *::before, *::after { animation:none !important; transition:none !important; }
+    }
 
     /* ─── RESPONSIVE ─── */
     @media (max-width: 900px) {
@@ -264,16 +403,14 @@
       <a href="#story">About</a>
       <a href="https://x.com/minleung523" target="_blank" rel="noopener">X (@minleung523)</a>
     </div>
-    <div class="hamburger" id="hamburger" onclick="openMenu()">
-      <span></span><span></span><span></span>
-    </div>
+    <button type="button" class="hamburger" id="hamburger" onclick="openMenu()" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false"><span></span><span></span><span></span></button>
   </nav>
 
   <div class="mobile-menu" id="mobileMenu">
-    <button class="mobile-close" onclick="closeMenu()">✕</button>
-    <a href="#personal" onclick="closeMenu()">Coaching &amp; UNDIVIDED 不二</a>
-    <a href="#corporate" onclick="closeMenu()">Corporate &amp; AI</a>
-    <a href="#story" onclick="closeMenu()">About</a>
+    <button type="button" class="mobile-close" onclick="closeMenu()" aria-label="Close menu">✕</button>
+    <a href="#personal" onclick="closeMenu(false)">Coaching &amp; UNDIVIDED 不二</a>
+    <a href="#corporate" onclick="closeMenu(false)">Corporate &amp; AI</a>
+    <a href="#story" onclick="closeMenu(false)">About</a>
     <a href="https://x.com/minleung523" target="_blank" rel="noopener" onclick="closeMenu()">X (@minleung523)</a>
   </div>
 
@@ -289,49 +426,52 @@
       <h1>Minutes Leung</h1>
       <p class="hero-sub">Founder and coach with 20+ years in institutional finance. Choose the path that brings you here.</p>
     </div>
-    <div class="scroll-indicator">
-      <span>Scroll</span>
-      <div class="scroll-line"></div>
-    </div>
   </section>
 
   <!-- 2-DOOR HUB -->
-  <section class="doors" id="hub">
+  <section class="doors" id="hub" aria-labelledby="hub-title">
     <div class="container">
-      <div class="doors-header">
-        <p class="section-eyebrow">Two ways to work together</p>
-        <h2 class="section-title">How can I <em>help you?</em></h2>
-      </div>
+      <div class="doors-header sr-only"><h2 class="section-title" id="hub-title">How can I help you?</h2></div>
       <div class="doors-grid">
-        <article class="door-card" id="personal">
+        <article class="door-card" id="personal" aria-labelledby="personal-title">
           <p class="door-label">01 · For individuals</p>
-          <h3 class="door-title">Personal Coaching, Coaching Container &amp; UNDIVIDED 不二</h3>
-          <p class="door-body">Personal coaching, a guided coaching container, and the UNDIVIDED 不二 practice for individuals who want to bring their work and inner life together.</p>
-          <div class="door-links">
-            <a href="coaching.html">Explore the Coaching Container</a>
-            <a href="https://minutesleung.substack.com" target="_blank" rel="noopener">Read UNDIVIDED 不二 on Substack</a>
-            <a href="shop.html">Shop Digital Offers</a>
-            <a href="bundle.html">UNDIVIDED Foundations — $197</a>
-            <a href="magic-money.html">Money Magic Decoded — $397</a>
-            <a href="course.html">Automate Your Empire — $997</a>
-            <a href="manifesto.html">Explore UNDIVIDED 不二</a>
-            <a href="division-index.html">Take the Free Division Index</a>
+          <div class="door-heading">
+            <h3 class="door-title" id="personal-title">Personal Coaching &amp; UNDIVIDED 不二</h3>
+            <p class="door-sub">With Minutes Leung</p>
           </div>
-          <a href="mailto:info@minutesleung.com" class="btn-primary">Email info@minutesleung.com</a>
+          <p class="door-body">Coaching for your work and personal life.</p>
+          <a href="mailto:info@minutesleung.com?subject=Personal%20Coaching%20%26%20UNDIVIDED" class="btn-primary">Email info@minutesleung.com</a>
+          <div class="door-links">
+            <a href="coaching.html">The Undivided Circle</a>
+            <a href="manifesto.html">Read the manifesto</a>
+          </div>
         </article>
-        <article class="door-card" id="corporate">
+        <article class="door-card" id="corporate" aria-labelledby="corporate-title">
           <p class="door-label">02 · For organisations</p>
-          <h3 class="door-title">Corporate &amp; AI Strategy Consultancy</h3>
-          <p class="door-sub">Ra Arc Capital / Ventural8</p>
-          <p class="door-body">Corporate strategy, AI adoption and automation consultancy, and executive workshops and keynotes for leadership teams and organisations.</p>
-          <div class="door-links">
-            <a href="consulting.html">Explore Corporate Consultancy</a>
-            <a href="speaking.html">Keynotes &amp; Speaking</a>
+          <div class="door-heading">
+            <h3 class="door-title" id="corporate-title">Corporate &amp; AI Strategy<br class="title-break"> Consultancy</h3>
+            <p class="door-sub">Ra Arc Capital / Ventural8</p>
           </div>
-          <a href="mailto:info@raarccapital.com?subject=Corporate%20%26%20AI%20Strategy%20Consultancy" class="btn-primary">Contact info@raarccapital.com</a>
-          <p class="door-note">Services are limited to business consultancy.</p>
+          <p class="door-body">Strategy, AI adoption and team workshops.</p>
+          <a href="mailto:info@raarccapital.com?subject=Corporate%20%26%20AI%20Strategy%20Consultancy" class="btn-primary">Email info@raarccapital.com</a>
+          <div class="door-links">
+            <a href="consulting.html">Corporate consultancy</a>
+            <a href="speaking.html">Keynotes &amp; speaking</a>
+          </div>
         </article>
       </div>
+      <details class="doors-resources">
+        <summary>More personal resources &amp; UNDIVIDED 不二</summary>
+        <div class="doors-resource-list">
+          <a href="https://minutesleung.substack.com" target="_blank" rel="noopener">Read UNDIVIDED 不二 on Substack ↗</a>
+          <a href="division-index.html">Take the Free Division Index</a>
+          <a href="shop.html">Shop Digital Offers</a>
+          <a href="bundle.html">UNDIVIDED Foundations — $197</a>
+          <a href="magic-money.html">Money Magic Decoded — $397</a>
+          <a href="course.html">Automate Your Empire — $997</a>
+        </div>
+      </details>
+      <p class="door-note">Our services are limited to personal coaching and business consultancy.</p>
     </div>
   </section>
 
@@ -341,7 +481,7 @@
       <span>You Were Told To Choose</span><span class="ticker-dot">✦</span>
       <span>You Don't Have To</span><span class="ticker-dot">✦</span>
       <span>The Integration Age</span><span class="ticker-dot">✦</span>
-      <span>Finance · Consciousness · AI</span><span class="ticker-dot">✦</span>
+      <span>Business · Consciousness · AI</span><span class="ticker-dot">✦</span>
       <span>End The Split</span><span class="ticker-dot">✦</span>
       <span>The Division Tax Ends Here</span><span class="ticker-dot">✦</span>
       <span>The Wholeness Advantage</span><span class="ticker-dot">✦</span>
@@ -349,7 +489,7 @@
       <span>You Were Told To Choose</span><span class="ticker-dot">✦</span>
       <span>You Don't Have To</span><span class="ticker-dot">✦</span>
       <span>The Integration Age</span><span class="ticker-dot">✦</span>
-      <span>Finance · Consciousness · AI</span><span class="ticker-dot">✦</span>
+      <span>Business · Consciousness · AI</span><span class="ticker-dot">✦</span>
       <span>End The Split</span><span class="ticker-dot">✦</span>
       <span>The Division Tax Ends Here</span><span class="ticker-dot">✦</span>
       <span>The Wholeness Advantage</span><span class="ticker-dot">✦</span>
@@ -369,7 +509,7 @@
           <p class="intro-quote">"You cannot build a whole future from a divided self."</p>
           <p class="section-body" style="margin-bottom:1.4rem">Two and a half years ago, I lost almost everything I had built. My marriage. My closest friendships. My career. My savings. In a single season, the entire architecture of my life came down.</p>
           <p class="section-body" style="margin-bottom:1.4rem">And here is what I could not explain to the people who loved me: I wasn't losing it because I had failed. I was losing it because I had finally stopped pretending. For years I ran two selves — the competent operator the corporate world rewarded, and the awakening woman beneath her who no longer fit its polarity. The day I let the whole of me into every room, the life built to hold only half of me could not survive it.</p>
-          <p class="section-body" style="margin-bottom:2.4rem">I don't call that loss anymore. I call it the price of becoming someone I could finally live inside. UNDIVIDED is what I built from the other side of it — and I don't only teach it, I build it: a company and a body of work designed in full alignment with my consciousness, from how I hire to how I hold integrity when no one is watching. The strategy and the soul, the capital and the consciousness — one act, not two.</p>
+          <p class="section-body" style="margin-bottom:2.4rem">I don't call that loss anymore. I call it the price of becoming someone I could finally live inside. UNDIVIDED is what I built from the other side of it — and I don't only teach it, I build it: a company and a body of work designed in full alignment with my consciousness, from how I hire to how I hold integrity when no one is watching. The strategy and the soul — one act, not two.</p>
           <div class="credentials">
             <span class="cred-pill">Two Decades in Institutional Finance</span>
             <span class="cred-pill">Antler-Backed AI Founder</span>
@@ -427,7 +567,7 @@
           <span class="law-num">The Second Law</span>
           <h3 class="law-title">The Division Tax</h3>
           <p class="law-sub">The Hidden Cost of Choosing</p>
-          <p class="law-quote">"Every part of yourself you suppress is paid for somewhere else — in your health, your relationships, your judgment, or your returns."</p>
+          <p class="law-quote">"Every part of yourself you suppress is paid for somewhere else — in your health, your relationships, your judgment, or your daily life."</p>
           <p class="law-body">Division is not free. It is a tax, silently levied, compounding. Most high-performers are paying it and have no line item for it. Naming the tax is often the entire intervention.</p>
         </div>
         <div class="law-card">
@@ -435,7 +575,7 @@
           <h3 class="law-title">The Wholeness Advantage</h3>
           <p class="law-sub">Integration as Competitive Edge</p>
           <p class="law-quote">"Integration is not a moral luxury. It is a competitive advantage — and in the age of machines, the last one."</p>
-          <p class="law-body">Wholeness is not being sold as virtue. It is being sold as edge. Machines optimize everything else. What remains scarce is judgment, wisdom, and the capacity to act from a whole self. That single reframe is what makes this fundable, teachable, and boardroom-safe.</p>
+          <p class="law-body">Wholeness is not being sold as virtue. It is being sold as edge. Machines optimize everything else. What remains scarce is judgment, wisdom, and the capacity to act from a whole self. That single reframe is what makes this practical, teachable, and useful to leadership teams.</p>
         </div>
         <div class="law-card">
           <span class="law-num">The Fourth Law</span>
@@ -530,8 +670,8 @@
         </a>
         <a href="consulting.html" class="offer-row">
           <div>
-            <p class="offer-tier">Corporate · Advisory</p>
-            <p class="offer-name">UNDIVIDED Advisory</p>
+            <p class="offer-tier">Corporate · Consultancy</p>
+            <p class="offer-name">Corporate &amp; AI Strategy Consultancy</p>
           </div>
           <p class="offer-desc">Corporate consulting and keynote speaking for organisations ready to lead from wholeness. Integration for boards, executive teams, and conferences. The Integration Age, brought into the room.</p>
           <div class="offer-price">Bespoke<span>Quotation · Scope-Based</span></div>
@@ -555,9 +695,6 @@
           <p class="book-subtitle">Money Magic and AI for Burned-Out Builders Ready to Wake Up</p>
           <div class="signature-line"></div>
           <p class="section-body" style="margin-bottom:1.4rem">This is where UNDIVIDED began. Written before the doctrine had a name — but carrying every law within it. The Sovereign Founder is the origin document: the first transmission of the idea that you were not built to choose, and that building from a divided self was always the wrong game.</p>
-          <div class="book-pull-quote">
-            <p>"Sovereign wealth isn't built by doing more. It's built by becoming the person money flows to — and that person is whole."</p>
-          </div>
           <p class="section-body" style="margin-bottom:2.4rem">Spanning money psychology, AI automation, and energetic architecture — this is the book that bridges what no one else has dared to connect. Read it as the philosophical foundation. Then step into the ecosystem when you're ready to build.</p>
           <a href="https://www.amazon.com/Sovereign-Founder-Money-Burned-Out-Builders/dp/B0H1GH25B6/ref=sr_1_1?crid=3SOB77LV1MH6B&dib=eyJ2IjoiMSJ9.ZzWtqA7vBMqYBwls_Q2Vzg.2VjmkI1cdQ-lFTFXmJwImvGD7L-JeygRFtLR9Kjjz5k&dib_tag=se&keywords=the+sovereign+founder+minutes+leung&qid=1782439933&sprefix=the+sovereign+founder+minutes+leu%2Caps%2C343&sr=8-1" class="btn-primary" target="_blank" rel="noopener">Get the Book on Amazon →</a>
         </div>
@@ -658,8 +795,10 @@
       <p class="section-eyebrow">The Split Ends Here</p>
       <h2 class="section-title">You were built for <em>both.</em></h2>
       <p class="section-body">Whether you begin with the free Division Index or apply directly to The Undivided Circle — the path leads to the same place: a life and business built from a whole self, not a divided one.</p>
-      <a href="coaching.html" class="btn-dark">Apply to The Undivided Circle</a>
-      <a href="division-index.html" class="btn-outline-dark">Get the Division Index — Free →</a>
+      <div class="cta-actions">
+        <a href="coaching.html" class="btn-dark">Apply to The Undivided Circle</a>
+        <a href="division-index.html" class="btn-outline-dark">Get the Division Index — Free →</a>
+      </div>
     </div>
   </section>
 
@@ -670,7 +809,7 @@
         <div class="footer-brand">
           <a href="index.html" class="logo">UNDIVIDED</a>
           <span class="logo-sub">by Minutes Leung</span>
-          <p>Former finance executive. Antler-backed AI founder. Author. Breathwork coach. Building the movement for those who refuse the false binary — at the intersection of consciousness, finance, and technology.</p>
+          <p>Founder and coach with 20+ years in institutional finance. Personal coaching and UNDIVIDED 不二 for individuals; corporate and AI strategy consultancy for organisations.</p>
         </div>
         <div class="footer-col">
           <h4>Explore</h4>
@@ -684,18 +823,18 @@
           <h4>Work Together</h4>
           <a href="coaching.html">The Undivided Circle</a>
           <a href="group.html">The Undivided 7</a>
-          <a href="inner-capital.html">Inner Capital</a>
-          <a href="consulting.html">UNDIVIDED Advisory</a>
+          <a href="consulting.html">Corporate &amp; AI Strategy Consultancy</a>
         </div>
-        <div class="footer-col">
+        <div class="footer-col footer-connect">
           <h4>Connect</h4>
           <a href="https://linkedin.com/in/minutesleung" target="_blank" rel="noopener">LinkedIn</a>
           <a href="https://instagram.com/minutesleung" target="_blank" rel="noopener">Instagram</a>
           <a href="https://open.spotify.com/show/5HjaSD6w9AI2nLfwkGlNZE" target="_blank" rel="noopener">Podcast</a>
-          <a href="mailto:info@minutesleung.com">info@minutesleung.com</a>
-          <a href="mailto:info@raarccapital.com">info@raarccapital.com</a>
+          <a href="mailto:info@minutesleung.com?subject=Personal%20Coaching%20%26%20UNDIVIDED"><span class="footer-role">Personal Coaching &amp; UNDIVIDED 不二</span>info@minutesleung.com</a>
+          <a href="mailto:info@raarccapital.com?subject=Corporate%20%26%20AI%20Strategy%20Consultancy"><span class="footer-role">Corporate &amp; AI Strategy Consultancy</span>info@raarccapital.com</a>
         </div>
       </div>
+      <p class="scope-note">Ra Arc Capital and Ventural8 provide corporate and AI strategy consultancy only.</p>
       <div class="footer-bottom">
         <p>© 2026 Minutes Leung · UNDIVIDED. All rights reserved.</p>
         <div class="social-links">
@@ -711,7 +850,7 @@
     .popup-overlay { display: none; position: fixed; inset: 0; z-index: 9999; background: rgba(8,8,8,0.88); backdrop-filter: blur(8px); align-items: center; justify-content: center; padding: 1.5rem; }
     .popup-card { background: #0d0d0d; border: 1px solid rgba(201,168,76,0.3); max-width: 480px; width: 100%; padding: 3rem 2.5rem; position: relative; text-align: center; animation: popupIn 0.35s cubic-bezier(0.25,0.46,0.45,0.94) both; box-shadow: 0 0 60px rgba(201,168,76,0.08), 0 0 120px rgba(26,154,154,0.06); }
     @keyframes popupIn { from { opacity: 0; transform: scale(0.94) translateY(12px); } to { opacity: 1; transform: scale(1) translateY(0); } }
-    .popup-close-btn { position: absolute; top: 1.2rem; right: 1.4rem; background: none; border: none; color: rgba(245,240,235,0.3); font-size: 1.4rem; cursor: pointer; line-height: 1; transition: color 0.2s; }
+    .popup-close-btn { position: absolute; top: 1.2rem; right: 1.4rem; background: none; border: none; color: var(--cream); font-size: 1.4rem; cursor: pointer; line-height: 1; transition: color 0.2s; width: 44px; height: 44px; }
     .popup-close-btn:hover { color: var(--gold); }
     .popup-glyph { font-size: 2.4rem; margin-bottom: 1.5rem; display: block; }
     .popup-headline { font-family: 'Playfair Display', Georgia, serif; font-size: 1.9rem; font-weight: 400; color: #F5F0EB; line-height: 1.2; margin-bottom: 1rem; }
@@ -719,7 +858,7 @@
     .popup-body strong { color: #C9A84C; font-weight: 500; }
     .popup-backup { display: block; font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: #1A9A9A; text-decoration: none; border: 1px solid rgba(26,154,154,0.35); padding: 0.8rem 1.5rem; margin-bottom: 1rem; transition: border-color 0.2s, color 0.2s; }
     .popup-backup:hover { border-color: #1A9A9A; color: #fff; }
-    .popup-dismiss { background: none; border: none; color: rgba(245,240,235,0.35); font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; transition: color 0.2s; margin-top: 0.25rem; }
+    .popup-dismiss { background: none; border: none; color: var(--text-soft); font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; transition: color 0.2s; margin-top: 0.25rem; min-height: 44px; }
     .popup-dismiss:hover { color: rgba(245,240,235,0.7); }
     .popup-rule { width: 40px; height: 1px; background: rgba(201,168,76,0.25); margin: 0 auto 1.8rem; }
   </style>
@@ -731,8 +870,6 @@
       <h3 class="popup-headline">Your Division Index<br>is on its way.</h3>
       <div class="popup-rule"></div>
       <p class="popup-body">We've sent it to <strong id="popupEmailAddr">your inbox</strong>.<br>It usually arrives within 1–2 minutes.<br>Check your spam folder if you don't see it.</p>
-      <a href="https://minutesleung.com/course-assets/ai-toolkit.pdf" class="popup-backup" target="_blank" rel="noopener">📄 &nbsp;Download directly (backup)</a>
-      <br>
       <button class="popup-dismiss" onclick="closeEmailPopup()">Close</button>
     </div>
   </div>
@@ -740,8 +877,19 @@
   <script>
     const nav = document.getElementById('mainNav');
     window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 60); });
-    function openMenu() { document.getElementById('mobileMenu').classList.add('open'); document.body.style.overflow = 'hidden'; }
-    function closeMenu() { document.getElementById('mobileMenu').classList.remove('open'); document.body.style.overflow = ''; }
+    function openMenu() {
+      document.getElementById('mobileMenu').classList.add('open');
+      document.body.style.overflow = 'hidden';
+      document.getElementById('hamburger').setAttribute('aria-expanded','true');
+      document.querySelector('.mobile-close').focus();
+    }
+    function closeMenu(returnFocus = true) {
+      const wasOpen = document.getElementById('mobileMenu').classList.contains('open');
+      document.getElementById('mobileMenu').classList.remove('open');
+      document.body.style.overflow = '';
+      document.getElementById('hamburger').setAttribute('aria-expanded','false');
+      if (wasOpen && returnFocus !== false) document.getElementById('hamburger').focus();
+    }
     const N8N_WEBHOOK_URL = 'https://raarccapital.app.n8n.cloud/webhook/lead-magnet-signup';
     async function handleLMSubmit(e) {
       e.preventDefault();
@@ -759,8 +907,25 @@
     }
     function showEmailPopup(email) { const el = document.getElementById('emailPopup'); const emailEl = document.getElementById('popupEmailAddr'); if (emailEl) emailEl.textContent = email; if (el) { el.style.display = 'flex'; document.body.style.overflow = 'hidden'; } }
     function closeEmailPopup() { const el = document.getElementById('emailPopup'); if (el) { el.style.display = 'none'; document.body.style.overflow = ''; } }
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeEmailPopup(); });
-    document.querySelectorAll('a[href^="#"]').forEach(a => { a.addEventListener('click', e => { const target = document.querySelector(a.getAttribute('href')); if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); } }); });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') { closeEmailPopup(); closeMenu(); }
+      if (e.key === 'Tab' && document.getElementById('mobileMenu').classList.contains('open')) {
+        const items = [...document.querySelectorAll('#mobileMenu button, #mobileMenu a[href]')];
+        const first = items[0], last = items[items.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    });
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (!target) return;
+        e.preventDefault();
+        if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+        target.focus({ preventScroll: true });
+        target.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      });
+    });
   </script>
 </body>
 </html>
