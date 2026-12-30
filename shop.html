@@ -27,7 +27,7 @@
     .nav-links a:hover{color:var(--gold);}
     .nav-cta{border:1px solid var(--gold);color:var(--gold)!important;padding:.55rem 1.4rem;}
     .nav-cta:hover{background:var(--gold);color:var(--black)!important;}
-    @media(max-width:860px){nav{padding:1rem 1.5rem}.nav-links a:not(.nav-cta){display:none}}
+    @media(max-width:860px){nav{padding:1rem 1.5rem}.nav-links a:not(.nav-cta):not(.substack){display:none}}
     .hero{position:relative;padding:11rem 1.5rem 4rem;text-align:center;overflow:hidden;}
     .glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 60% 50% at 50% 22%,rgba(26,154,154,.16) 0%,transparent 62%),radial-gradient(ellipse 45% 40% at 82% 92%,rgba(201,168,76,.08) 0%,transparent 60%);}
     .hero-inner{position:relative;z-index:2;max-width:800px;margin:0 auto;}
@@ -62,9 +62,47 @@
     footer .logo{font-family:var(--serif);font-size:1.3rem;letter-spacing:.2em;color:var(--gold);text-decoration:none;}
     footer p{font-size:.75rem;color:rgba(245,240,235,.45);margin-top:.8rem;}
     footer .scope-note{font-size:.72rem;color:rgba(245,240,235,.76);margin-top:.8rem;}
-    footer .fl{margin-top:1.2rem;display:flex;gap:1.6rem;justify-content:center;flex-wrap:wrap;}
+    footer .fl{margin-top:1.2rem;display:flex;gap:1.6rem;justify-content:center;flex-wrap:wrap;align-items:center;}
     footer .fl a{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(245,240,235,.6);text-decoration:none;}
     footer .fl a:hover{color:var(--gold);}
+
+    nav a.substack, footer a.substack { display:inline-flex; align-items:center; gap:.35em; min-height:44px; color:var(--gold); }
+    nav a.substack:hover, footer a.substack:hover { color:var(--gold2); }
+    @media (min-width:861px) and (max-width:1199px) {
+      nav { padding-inline:1.25rem; }
+      .nav-links { gap:1rem; }
+      .nav-links a { letter-spacing:.05em; }
+    }
+    @media (max-width:860px) {
+      .nav-links .substack span { display:none; }
+    }
+    @media (max-width:480px) {
+      nav { padding:.75rem .625rem; }
+      .nav-logo-main { font-size:.9rem; letter-spacing:.08em; }
+      .nav-logo-sub { font-size:.52rem; letter-spacing:.05em; }
+      .nav-links { gap:.5rem; }
+      .nav-links a { font-size:.7rem; letter-spacing:.02em; }
+      .nav-cta { display:flex; align-items:center; text-align:center; min-height:44px; max-width:5rem; padding:.35rem .5rem; line-height:1.25; }
+    }
+
+    .workshop { padding-top:0; }
+    .workshop .container { background:var(--black2); border:1px solid rgba(201,168,76,.45); border-top:2px solid var(--gold); padding:clamp(1.25rem,4vw,3rem); }
+    .workshop .eyebrow, .workshop h2 em { color:var(--gold); }
+    .workshop h2 em { white-space:nowrap; }
+    .workshop .eyebrow, .workshop-credit { text-wrap:balance; }
+    .workshop h2 { font:clamp(1.875rem,4vw,3rem)/1.2 var(--serif); margin-bottom:1rem; }
+    .workshop .btn-primary { background:var(--gold); box-shadow:none; color:var(--black); }
+    .workshop .btn-primary:hover { background:var(--gold2); }
+    .workshop .container { display:grid; grid-template-columns:1fr minmax(290px, 34%); align-items:center; gap:clamp(2rem,5vw,5rem); }
+    .workshop-credit { margin-top:1rem; color:var(--gold); font-size:.9rem; }
+    .workshop-actions { text-align:center; }
+    .workshop-actions strong { font:1.75rem var(--serif); color:var(--gold2); }
+    .workshop-actions .btn-primary { width:100%; margin:.75rem 0; padding:.85rem .5rem; font-size:.9375rem; letter-spacing:0; text-transform:none; }
+    .workshop-note { font-size:.8125rem; color:rgba(245,240,235,.76); text-wrap:balance; }
+    .workshop-actions a:last-child { display:inline-flex; align-items:center; min-height:44px; margin-top:.5rem; color:var(--gold2); text-underline-offset:4px; }
+    @media (max-width:760px) {
+      .workshop .container { grid-template-columns:1fr; }
+    }
   </style>
 </head>
 <body>
@@ -74,6 +112,7 @@
       <a href="manifesto.html">Manifesto</a>
       <a href="integration.html">Integration</a>
       <a href="division-index.html">Division Index</a>
+      <a href="https://minutesleung.substack.com" class="substack" target="_blank" rel="noopener noreferrer" aria-label="Substack: UNDIVIDED 不二 (opens in a new tab)"><span>Substack:</span> UNDIVIDED 不二</a>
       <a href="coaching.html" class="nav-cta">Apply</a>
     </div>
   </nav>
@@ -86,6 +125,23 @@
       <p class="sub">This is not a menu of services. It is a single ascension — each level makes the next one inevitable, and every one runs the same method: name the split, count the tax, refuse the OR, fuse, build undivided.</p>
     </div>
   </header>
+
+  <section class="workshop" aria-labelledby="workshop-title">
+    <div class="container">
+      <div>
+        <p class="eyebrow">For individuals · Self-paced digital workshop</p>
+        <h2 id="workshop-title">AI as <em>Co-Creator</em></h2>
+        <p>Work through one decision with five Mirror prompts, then put the screen aside and draw your own boundaries for AI. Five pre-recorded videos and a downloadable Companion Guide let you follow along at your own pace.</p>
+        <p class="workshop-credit">Minutes Leung — Founder · 20+ years in institutional finance</p>
+      </div>
+      <div class="workshop-actions">
+        <p><strong>US$97</strong> · One-time payment</p>
+        <a class="btn-primary" href="mailto:info@minutesleung.com?subject=AI%20as%20Co-Creator%20Workshop%20%28US%2497%29%20%E2%80%94%20Waitlist%20%2F%20Enquiry">Join waitlist / enquire by email</a>
+        <p class="workshop-note">Opens an email to info@minutesleung.com. Online checkout is not available yet.</p>
+        <a href="ai-as-co-creator.html">Workshop details →</a>
+      </div>
+    </div>
+  </section>
 
   <section class="divx">
     <div class="container">
@@ -169,6 +225,7 @@
     <p>© 2026 Minutes Leung · UNDIVIDED. All rights reserved.</p>
     <p class="scope-note">Ra Arc Capital and Ventural8 provide corporate and AI strategy consultancy only.</p>
     <div class="fl">
+      <a href="https://minutesleung.substack.com" class="substack" target="_blank" rel="noopener noreferrer">Substack: UNDIVIDED 不二</a>
       <a href="index.html">Home</a>
       <a href="manifesto.html">Manifesto</a>
       <a href="integration.html">Integration</a>
